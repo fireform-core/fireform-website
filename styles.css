@@ -185,7 +185,7 @@ button {
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  box-shadow: 0 2px 8px rgba(249, 87, 56, 0.22);
+  box-shadow: 0 2px 8px rgba(24, 24, 27, 0.18);
 }
 
 .brand-icon-box img {
@@ -3557,3 +3557,9 @@ button {
     text-align: center;
   }
 }
+
+/* Download page: line the buttons up across cards of different heights and
+   keep check marks next to the first line of wrapped text. */
+.download-feature-list { flex: 1 1 auto; }
+.download-feature-list li { align-items: flex-start; }
+.download-platform-card .btn-block { margin-top: auto; }
