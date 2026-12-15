@@ -4,9 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FireForm — AI-Powered Incident Reporting for First Responders</title>
+  <title>Report once, file everywhere — FireForm</title>
   <meta name="description"
-    content="FireForm is a UN-recognized Digital Public Good. Report once, file everywhere. Eliminate redundant paperwork with 100% offline, on-device AI for first responders.">
+    content="FireForm is an open-source, local-first tool for first responders: describe an incident once and it fills your PDF forms. A recognized Digital Public Good.">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="stylesheet" href="styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,39 +18,28 @@
 
 <body>
 
-  <!-- Top Sticky Navigation Bar -->
   <header class="site-header">
     <div class="container">
       <div class="header-inner">
-        <!-- Logo and Brand -->
-        <a href="index.html" class="brand-link" id="brand-home-link">
+        <a href="index.html" class="brand-link">
           <div class="brand-icon-box">
             <img src="assets/app-icon.png" alt="FireForm" width="30" height="30">
           </div>
           <span>FireForm</span>
-
         </a>
 
-        <!-- Center Nav Items -->
         <ul class="nav-menu">
-          <li><a href="#features" class="nav-link">Features</a></li>
-          <li><a href="#demo" class="nav-link">Product Demo</a></li>
-          <li><a href="#agencies" class="nav-link">Agencies</a></li>
-          <li><a href="#creators" class="nav-link">Team</a></li>
-          <li><a href="dpg.html" class="nav-link">DPG &amp; SDGs <span class="badge-new">UN</span></a></li>
-          <li><a href="download.html" class="nav-link">Downloads</a></li>
+          <li><a href="index.html#how-it-works" class="nav-link">How it works</a></li>
+          <li><a href="index.html#team" class="nav-link">Team</a></li>
+          <li><a href="dpg.html" class="nav-link">Digital Public Good</a></li>
+          <li><a href="index.html#join" class="nav-link">Join us</a></li>
         </ul>
 
-        <!-- Right Action CTAs -->
         <div class="header-actions">
           <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
-            class="btn btn-outline btn-sm">
-            <span>GitHub</span>
-          </a>
-          <a href="download.html" class="btn btn-primary btn-sm">
-            <span>Download v1.1.2</span>
-          </a>
-          <button class="mobile-toggle" aria-label="Toggle navigation menu">
+            class="btn btn-outline btn-sm">GitHub</a>
+          <a href="download.html" class="btn btn-primary btn-sm">Download</a>
+          <button class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <line x1="3" y1="12" x2="21" y2="12"></line>
               <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -62,1083 +51,249 @@
     </div>
   </header>
 
-  <!-- Hero Section — Split layout: headline left, PDF preview right -->
   <section class="hero-section hero-split">
     <div class="container">
       <div class="hero-split-grid">
 
-        <!-- Left: Headline + copy + CTAs + stats -->
         <div class="hero-split-left">
           <div class="hero-award-badge">
-            <div class="badge-stars">★ 4.9 · First Responders</div>
+            <div class="badge-stars">1st place, Reboot the Earth</div>
             <div class="badge-divider"></div>
-            <div class="badge-text">1st Place Reboot the Earth · UN Digital Public Good</div>
+            <div class="badge-text">Recognized Digital Public Good</div>
           </div>
 
           <h1 class="hero-title">
-            AI incident reporting.<br>
-            <span class="highlight-text">The paperwork files itself.</span>
+            Report once,<br>
+            <span class="highlight-text">file everywhere.</span>
           </h1>
 
           <p class="hero-subtitle">
-            Speak or type a single incident memo. FireForm's on-device AI reads every field, extracts structured data,
-            and fills every agency PDF form — 100% offline, zero cloud exposure.
+            Type or dictate one description of an incident. FireForm fills the fields of your PDF forms from it, and
+            you review the result before you use it. It runs on your own computer with a local AI model by default.
           </p>
 
           <div class="hero-actions">
-            <a href="download.html" class="btn btn-primary btn-lg">
-              <span>Download Free</span>
-            </a>
-            <a href="dpg.html" class="btn btn-secondary btn-lg">
-              <span>Explore UN SDG Impact →</span>
-            </a>
-          </div>
-
-          <div class="hero-stats-row">
-            <div class="hero-stat">
-              <span class="hero-stat-num">5+ hrs</span>
-              <span class="hero-stat-label">saved per shift</span>
-            </div>
-            <div class="hero-stat-divider"></div>
-            <div class="hero-stat">
-              <span class="hero-stat-num">100%</span>
-              <span class="hero-stat-label">offline & private</span>
-            </div>
-            <div class="hero-stat-divider"></div>
-            <div class="hero-stat">
-              <span class="hero-stat-num">1 memo</span>
-              <span class="hero-stat-label">fills all agency forms</span>
-            </div>
+            <a href="download.html" class="btn btn-primary btn-lg">Download</a>
+            <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
+              class="btn btn-secondary btn-lg">GitHub</a>
           </div>
         </div>
 
-        <!-- Right: Real PDF document with X-Ray Field Detection Animation (Instafill.ai style) -->
         <div class="hero-split-right">
-          <div class="pdf-real-viewport">
-
-            <!-- Carousel Top Header (like Instafill.ai in photo) -->
-            <div class="pdf-carousel-header">
-              <div class="pdf-carousel-title" id="pdfCarouselTitle">
-                <span class="pdf-carousel-name">ICS 209 Incident Summary</span> &nbsp;·&nbsp;
-                <span class="pdf-carousel-time">Filled by FireForm in 8 sec</span>
-              </div>
-              <div class="pdf-carousel-controls">
-                <button class="pdf-carousel-btn" id="pdfPrevBtn" aria-label="Previous form">‹</button>
-                <div class="pdf-carousel-dots">
-                  <span class="pdf-dot active" data-slide="0"></span>
-                  <span class="pdf-dot" data-slide="1"></span>
-                </div>
-                <button class="pdf-carousel-btn" id="pdfNextBtn" aria-label="Next form">›</button>
-              </div>
+          <figure class="pdf-real-viewport">
+            <figcaption class="pdf-carousel-header">
+              <span class="pdf-carousel-title">
+                <span class="pdf-carousel-name">ICS 201 Incident Briefing</span>&nbsp;·&nbsp;filled by FireForm
+              </span>
+            </figcaption>
+            <div class="pdf-document-sheet">
+              <img src="assets/screenshots/ics-201-filled-output.jpg" class="pdf-real-img" width="1000" height="1294"
+                alt="Page 1 of an ICS 201 Incident Briefing filled by FireForm: incident name Empire Grade Fire, incident number CA-CZU-004512, date 12/12, time 14:05, a situation summary, and prepared by Captain Dana Ortiz.">
             </div>
-
-            <!-- Realistic Document Paper Sheet -->
-            <div class="pdf-document-sheet" id="pdfDocumentSheet">
-              <img id="pdfPageImg" src="assets/ics-209-filled-retina.png"
-                alt="Official ICS 209 Incident Status Summary PDF auto-filled by FireForm" class="pdf-real-img">
-
-              <!-- Laser Scanline Sweeping Beam (X-Ray effect from fireform-frontend) -->
-              <div class="xray-scanline-beam"></div>
-
-              <!-- X-Ray Field Detection Bounding Boxes Overlay (Slide 0: ICS 209) -->
-              <div class="xray-field-overlay" id="xrayOverlaySlide0">
-                <div class="xray-box box-1" style="top: 6.8%; left: 19%; width: 28%; height: 2.8%;">
-                  <span class="xray-tag">Oak Ridge Fire</span>
-                </div>
-                <div class="xray-box box-2" style="top: 6.8%; left: 64%; width: 30%; height: 2.8%;">
-                  <span class="xray-tag">CA-SCU-008842</span>
-                </div>
-                <div class="xray-box box-3" style="top: 10.8%; left: 24%; width: 28%; height: 2.8%;">
-                  <span class="xray-tag">Commander M. Ramirez</span>
-                </div>
-                <div class="xray-box box-4" style="top: 10.8%; left: 76%; width: 18%; height: 4.8%;">
-                  <span class="xray-tag">Start: 14:18 PST</span>
-                </div>
-                <div class="xray-box box-5" style="top: 22.4%; left: 6.5%; width: 22%; height: 3.2%;">
-                  <span class="xray-tag">145 Acres</span>
-                </div>
-                <div class="xray-box box-6" style="top: 22.4%; left: 28.5%; width: 26%; height: 3.2%;">
-                  <span class="xray-tag">100% Contained</span>
-                </div>
-                <div class="xray-box box-7" style="top: 29.5%; left: 6.5%; width: 44%; height: 3.2%;">
-                  <span class="xray-tag">Prepared: Capt. S. Chen</span>
-                </div>
-                <div class="xray-box box-8" style="top: 35.5%; left: 6.5%; width: 44%; height: 3.2%;">
-                  <span class="xray-tag">Approved: Chief R. Miller</span>
-                </div>
-                <div class="xray-box box-9" style="top: 42.2%; left: 6.5%; width: 88%; height: 2.8%;">
-                  <span class="xray-tag">Santa Cruz, CA (State / County Mutual Aid)</span>
-                </div>
-                <div class="xray-box box-10" style="top: 55.6%; left: 6.5%; width: 46%; height: 2.8%;">
-                  <span class="xray-tag">Coords: 37°01'44"N 121°58'32"W</span>
-                </div>
-                <div class="xray-box box-11" style="top: 68.2%; left: 6.5%; width: 88%; height: 8.5%;">
-                  <span class="xray-tag">Narrative &amp; Apparatus Dispatched</span>
-                </div>
-              </div>
-
-              <!-- X-Ray Field Detection Bounding Boxes Overlay (Slide 1: ICS 201) -->
-              <div class="xray-field-overlay" id="xrayOverlaySlide1" style="display: none;">
-                <div class="xray-box box-1" style="top: 6.8%; left: 18%; width: 30%; height: 3%;">
-                  <span class="xray-tag">Evergreen Structure Fire</span>
-                </div>
-                <div class="xray-box box-2" style="top: 6.8%; left: 50%; width: 25%; height: 3%;">
-                  <span class="xray-tag">CA-2024-884</span>
-                </div>
-                <div class="xray-box box-3" style="top: 6.8%; left: 78%; width: 20%; height: 3%;">
-                  <span class="xray-tag">11/14/2026 14:18</span>
-                </div>
-                <div class="xray-box box-4" style="top: 19%; left: 7%; width: 86%; height: 20%;">
-                  <span class="xray-tag">Operational Grid Mapped</span>
-                </div>
-                <div class="xray-box box-5" style="top: 44.5%; left: 7%; width: 86%; height: 10%;">
-                  <span class="xray-tag">Situation &amp; Health Briefing</span>
-                </div>
-                <div class="xray-box box-6" style="top: 58%; left: 18%; width: 28%; height: 3%;">
-                  <span class="xray-tag">Capt. Sarah Chen</span>
-                </div>
-                <div class="xray-box box-7" style="top: 58%; left: 48%; width: 24%; height: 3%;">
-                  <span class="xray-tag">Engine 14 Primary</span>
-                </div>
-              </div>
-
-              <!-- HUD Detection Capsule (matching fireform-frontend DocumentViewer) -->
-              <div class="xray-hud-pill">
-                <span class="xray-pulse-dot"></span>
-                <span class="xray-hud-text">X-Ray Field Detection Active &nbsp;·&nbsp; <strong>24 fields
-                    mapped</strong></span>
-                <span class="xray-hud-badge">100% Offline AI</span>
-              </div>
-            </div>
-
-          </div>
+          </figure>
         </div>
 
       </div>
     </div>
   </section>
 
-  <!-- Logo Cloud / Recognition Strip -->
   <section class="logo-cloud-section">
-    <div class="logo-cloud-label">Recognized &amp; supported by leading global organizations</div>
+    <div class="logo-cloud-label">Organizations connected to FireForm</div>
     <div class="logo-marquee-track-wrapper">
       <div class="logo-marquee-track">
         <div class="logo-marquee-item"><img src="assets/united-nations-logo-png_seeklogo-247981.png"
             alt="United Nations" height="44"></div>
+        <div class="logo-marquee-item"><img src="assets/2021-Logo-Do-3.jpg" alt="UC Santa Cruz" height="40"></div>
         <div class="logo-marquee-item"><img src="assets/Logo_of_CAL_FIRE.svg.webp" alt="CAL FIRE" height="44"></div>
         <div class="logo-marquee-item"><img src="assets/Salesforce.com_logo.svg.webp" alt="Salesforce" height="32">
         </div>
         <div class="logo-marquee-item"><img src="assets/GSoC_logo.svg.webp" alt="Google Summer of Code" height="44">
         </div>
-        <div class="logo-marquee-item"><img src="assets/2021-Logo-Do-3.jpg" alt="UC Santa Cruz" height="40"></div>
         <div class="logo-marquee-item"><img src="assets/Digital_Public_Goods_Alliance_logo.png"
             alt="Digital Public Goods Alliance" height="36"></div>
-        <div class="logo-marquee-item"><img src="assets/Mistral_AI_logo_(2025–).svg.webp" alt="Mistral AI" height="28">
+        <div class="logo-marquee-item" aria-hidden="true"><img src="assets/united-nations-logo-png_seeklogo-247981.png"
+            alt="" height="44"></div>
+        <div class="logo-marquee-item" aria-hidden="true"><img src="assets/2021-Logo-Do-3.jpg" alt="" height="40"></div>
+        <div class="logo-marquee-item" aria-hidden="true"><img src="assets/Logo_of_CAL_FIRE.svg.webp" alt=""
+            height="44"></div>
+        <div class="logo-marquee-item" aria-hidden="true"><img src="assets/Salesforce.com_logo.svg.webp" alt=""
+            height="32"></div>
+        <div class="logo-marquee-item" aria-hidden="true"><img src="assets/GSoC_logo.svg.webp" alt="" height="44">
         </div>
-        <div class="logo-marquee-item"><img src="assets/united-nations-logo-png_seeklogo-247981.png"
-            alt="United Nations" height="44"></div>
-        <div class="logo-marquee-item"><img src="assets/Logo_of_CAL_FIRE.svg.webp" alt="CAL FIRE" height="44"></div>
-        <div class="logo-marquee-item"><img src="assets/Salesforce.com_logo.svg.webp" alt="Salesforce" height="32">
-        </div>
-        <div class="logo-marquee-item"><img src="assets/GSoC_logo.svg.webp" alt="Google Summer of Code" height="44">
-        </div>
-        <div class="logo-marquee-item"><img src="assets/2021-Logo-Do-3.jpg" alt="UC Santa Cruz" height="40"></div>
-        <div class="logo-marquee-item"><img src="assets/Digital_Public_Goods_Alliance_logo.png"
-            alt="Digital Public Goods Alliance" height="36"></div>
-        <div class="logo-marquee-item"><img src="assets/Mistral_AI_logo_(2025–).svg.webp" alt="Mistral AI" height="28">
-        </div>
+        <div class="logo-marquee-item" aria-hidden="true"><img src="assets/Digital_Public_Goods_Alliance_logo.png"
+            alt="" height="36"></div>
       </div>
     </div>
   </section>
 
-  <!-- 4-Grid Section ("Simplify task management for modern teams" style) -->
+  <section class="how-section" id="how-it-works">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-pill">How it works</span>
+        <h2 class="section-title">Describe, fill, review</h2>
+        <p class="section-subtitle">
+          The screenshots below are from the FireForm desktop app, filling an ICS 201 with the default local model
+          (qwen2.5:3b through Ollama).
+        </p>
+      </div>
+
+      <ol class="how-steps">
+        <li class="how-step">
+          <div class="how-step-text">
+            <span class="how-step-num">1</span>
+            <h3>Describe the incident</h3>
+            <p>Type what happened, or dictate it. Dictation is transcribed on your computer.</p>
+          </div>
+          <figure class="how-step-shot">
+            <img src="assets/screenshots/studio-narrative.jpg" width="1440" height="900" loading="lazy"
+              alt="FireForm Studio with a blank ICS 201 on the left and a typed incident narrative about the Empire Grade Fire in the AI Form Filler panel on the right.">
+            <figcaption>Type or dictate what happened.</figcaption>
+          </figure>
+        </li>
+
+        <li class="how-step">
+          <div class="how-step-text">
+            <span class="how-step-num">2</span>
+            <h3>FireForm fills the form</h3>
+            <p>
+              The AI model reads your description and fills the fields it can find an answer for. Fields with no
+              answer in your description stay empty.
+            </p>
+          </div>
+          <figure class="how-step-shot">
+            <img src="assets/screenshots/studio-filled.jpg" width="1440" height="900" loading="lazy"
+              alt="The same ICS 201 after filling: incident name, incident number, date and time are filled in, with a confirmation that the PDF was created.">
+            <figcaption>FireForm fills the form's fields; you review before using it.</figcaption>
+          </figure>
+        </li>
+
+        <li class="how-step">
+          <div class="how-step-text">
+            <span class="how-step-num">3</span>
+            <h3>Review and export</h3>
+            <p>
+              Check every field and correct anything the model got wrong. The filled PDF is saved on your computer,
+              ready to print or send.
+            </p>
+          </div>
+          <figure class="how-step-shot how-step-shot-page">
+            <img src="assets/screenshots/ics-201-filled-output.jpg" width="1000" height="1294" loading="lazy"
+              alt="Page 1 of the filled ICS 201 output PDF.">
+            <figcaption>The filled PDF, page 1.</figcaption>
+          </figure>
+        </li>
+      </ol>
+    </div>
+  </section>
+
   <section class="grid-features-section" id="features">
     <div class="container">
       <div class="section-head">
-        <span class="section-pill">Core Architecture</span>
-        <h2 class="section-title">Simplify incident management for modern teams</h2>
-        <p class="section-subtitle">
-          Break down chaotic field operations into clean, verified records. Keep your department moving forward without
-          the clerical burden.
-        </p>
+        <span class="section-pill">What it does</span>
+        <h2 class="section-title">What's in the app</h2>
       </div>
 
       <div class="four-grid">
         <div class="four-grid-item">
-          <div class="grid-item-icon icon-blue">🛡️</div>
-          <div class="grid-item-metric">Zero cloud dependency</div>
+          <div class="grid-item-metric">Your forms</div>
           <p class="grid-item-desc">
-            100% on-device local LLM execution guarantees sensitive incident notes, victim identities, and medical data
-            never touch external cloud servers.
+            Comes with ICS 201 to 213. Add any fillable PDF you use. For flat PDFs, FireForm can suggest fields to
+            make a fillable template; check it before you rely on it.
           </p>
         </div>
 
         <div class="four-grid-item">
-          <div class="grid-item-icon icon-green">⏱️</div>
-          <div class="grid-item-metric">5+ hours saved per shift</div>
+          <div class="grid-item-metric">Local AI by default</div>
           <p class="grid-item-desc">
-            Automate routine NFIRS and agency paperwork at the end of each call so firefighters can rest, recover, and
-            prepare for the next dispatch.
+            Ollama with qwen2.5:3b is the default. You can also use llama.cpp or your own OpenAI-compatible server,
+            all running locally.
           </p>
         </div>
 
         <div class="four-grid-item">
-          <div class="grid-item-icon icon-purple">🔄</div>
-          <div class="grid-item-metric">Report once, file everywhere</div>
+          <div class="grid-item-metric">Optional cloud models</div>
           <p class="grid-item-desc">
-            One master field recording or memo simultaneously populates County Sheriff, State Fire Marshal, and EMS
-            incident packages with zero duplicate typing.
+            Gemini, OpenAI and Anthropic are used only if you add an API key. If you pick one, your incident text is
+            sent to that provider.
           </p>
         </div>
 
         <div class="four-grid-item">
-          <div class="grid-item-icon icon-orange">📄</div>
-          <div class="grid-item-metric">Smart PDF field detection</div>
+          <div class="grid-item-metric">Your data stays with you</div>
           <p class="grid-item-desc">
-            Turn flat, non-fillable legacy PDF templates into interactive, intelligent digital forms ready for automated
-            data mapping.
+            Narratives, templates and filled PDFs are stored on your computer. Weather and address lookups are
+            online and only run when you click them.
           </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Interactive Product Demo Section (4 Distinct Tool Tabs - Issues #19, #17, #16, #15, #13) -->
-  <section class="demo-software-section" id="demo">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-pill">Interactive Product Demo</span>
-        <h2 class="section-title">Explore FireForm in your browser</h2>
-        <p class="section-subtitle">
-          Test the real software interface: real-time voice streaming, automatic PDF field detection, live context APIs,
-          and multi-provider model orchestration.
-        </p>
-      </div>
-
-      <!-- 4 Top-Level Tabs Navigation -->
-      <div class="demo-tabs-nav" role="tablist">
-        <button class="demo-tab-btn active" data-tab="tab-fill" role="tab" aria-selected="true">
-          <span class="demo-tab-num">01</span>
-          <div class="demo-tab-info">
-            <span class="demo-tab-title">Fill Form &amp; Voice Studio</span>
-            <span class="demo-tab-sub">Speech streaming &amp; multi-form autofill</span>
-          </div>
-        </button>
-        <button class="demo-tab-btn" data-tab="tab-templates" role="tab" aria-selected="false">
-          <span class="demo-tab-num">02</span>
-          <div class="demo-tab-info">
-            <span class="demo-tab-title">Template Builder</span>
-            <span class="demo-tab-sub">Smart PDF field detection &amp; schemas</span>
-          </div>
-        </button>
-        <button class="demo-tab-btn" data-tab="tab-context" role="tab" aria-selected="false">
-          <span class="demo-tab-num">03</span>
-          <div class="demo-tab-info">
-            <span class="demo-tab-title">ZIP &amp; Weather APIs</span>
-            <span class="demo-tab-sub">Geocoding &amp; fire weather telemetry</span>
-          </div>
-        </button>
-        <button class="demo-tab-btn" data-tab="tab-providers" role="tab" aria-selected="false">
-          <span class="demo-tab-num">04</span>
-          <div class="demo-tab-info">
-            <span class="demo-tab-title">Multi-Provider Setup</span>
-            <span class="demo-tab-sub">Local Ollama &amp; cloud model orchestration</span>
-          </div>
-        </button>
-      </div>
-
-      <!-- App Chrome Frame -->
-      <div class="demo-app-frame">
-        <div class="demo-app-chrome">
-          <div class="window-dots">
-            <div class="window-dot dot-red"></div>
-            <div class="window-dot dot-yellow"></div>
-            <div class="window-dot dot-green"></div>
-          </div>
-          <div class="demo-chrome-address">
-            <span class="demo-lock-icon">🔒</span>
-            <span id="demoAppAddress">FireForm Desktop · Station 14 · Local Offline Vault</span>
-          </div>
-          <div class="demo-chrome-status">
-            <span class="status-indicator-dot"></span>
-            <span id="demoEngineStatus">Ollama Local (0ms cloud latency)</span>
-          </div>
-        </div>
-
-        <!-- The 4 Tab Content Panels -->
-        <div class="demo-app-body">
-
-          <!-- TAB 1: Fill Form & Voice Studio -->
-          <div class="demo-tab-panel active" id="tab-fill">
-            <div class="demo-panel-grid">
-              <!-- Left: Inputs -->
-              <div class="demo-input-column">
-                <div class="demo-panel-header">
-                  <span class="demo-panel-badge">Step 1: Input Scene Narrative</span>
-                  <div class="demo-model-selector-bar">
-                    <label for="demoModelSelect">LLM Model:</label>
-                    <select id="demoModelSelect" class="demo-select">
-                      <option value="qwen2.5">Qwen 2.5 (Local Ollama · Recommended)</option>
-                      <option value="mistral">Mistral 7B (Offline Quantized)</option>
-                      <option value="claude">Claude 3.5 Sonnet (Anthropic API)</option>
-                      <option value="gpt4o">GPT-4o (OpenAI API)</option>
-                    </select>
-                  </div>
-                </div>
-
-                <div class="demo-textarea-wrap">
-                  <textarea id="demoInputText" class="demo-textarea" rows="6"
-                    placeholder="Speak or type incident narrative...">Engine 14 arrived on scene at 14:22 at 742 Evergreen Terrace. Confirmed single-family two-story structure fire with heavy smoke from rear bedroom. Two 1.75 inch attack lines deployed. Hydrant established at corner of Elm. Primary search all-clear. Fire under control at 14:58 PST. No civilian or firefighter injuries.</textarea>
-                </div>
-
-                <div class="demo-action-bar">
-                  <button id="demoMicBtn" class="btn btn-outline btn-sm">
-                    <span class="mic-dot"></span>
-                    <span id="demoMicText">🎙️ Stream Voice Memo</span>
-                  </button>
-                  <button id="demoFillBtn" class="btn btn-primary btn-sm">
-                    <span>⚡ Autofill 3 Agency Forms</span>
-                  </button>
-                </div>
-
-                <div class="demo-hint-text">
-                  <span>💡 Tip: Click <strong>"Stream Voice Memo"</strong> to test real-time simulated speech-to-text
-                    streaming into the textarea.</span>
-                </div>
-              </div>
-
-              <!-- Right: Form Tiles & Schema Extraction -->
-              <div class="demo-output-column">
-                <div class="demo-panel-header">
-                  <span class="demo-panel-badge">Step 2: Auto-Populated Agency Package</span>
-                  <span class="demo-status-pill status-ready" id="demoFillStatus">✓ 3 Forms Ready (100%)</span>
-                </div>
-
-                <div class="demo-agency-tiles">
-                  <div class="demo-tile active">
-                    <div class="demo-tile-left">
-                      <span class="demo-tile-icon">📑</span>
-                      <div>
-                        <div class="demo-tile-name">NFIRS-1 Basic Module</div>
-                        <div class="demo-tile-meta">US Fire Administration (Federal)</div>
-                      </div>
-                    </div>
-                    <span class="demo-badge-check">✓ Mapped</span>
-                  </div>
-
-                  <div class="demo-tile active">
-                    <div class="demo-tile-left">
-                      <span class="demo-tile-icon">🌲</span>
-                      <div>
-                        <div class="demo-tile-name">CAL FIRE FC-33 Wildland</div>
-                        <div class="demo-tile-meta">State Fire Marshal Incident Report</div>
-                      </div>
-                    </div>
-                    <span class="demo-badge-check">✓ Mapped</span>
-                  </div>
-
-                  <div class="demo-tile active">
-                    <div class="demo-tile-left">
-                      <span class="demo-tile-icon">🚑</span>
-                      <div>
-                        <div class="demo-tile-name">County EMS Handover PCR</div>
-                        <div class="demo-tile-meta">Patient Care Medical Record (Offline HIPAA)</div>
-                      </div>
-                    </div>
-                    <span class="demo-badge-check">✓ Mapped</span>
-                  </div>
-                </div>
-
-                <!-- Structured Extraction Output -->
-                <div class="demo-schema-box">
-                  <div class="demo-schema-header">
-                    <span id="demoSchemaTitle">Extracted Schema (Qwen 2.5 Local)</span>
-                    <span class="demo-code-badge">JSON Valid</span>
-                  </div>
-                  <pre class="demo-schema-code" id="demoSchemaCode"><code>{
-  "incident_type": "111 - Building Fire",
-  "location": "742 Evergreen Terrace, Santa Cruz, CA",
-  "apparatus": ["Engine 14", "Water Tender 2", "Medic 8"],
-  "times": {"alarm": "14:18", "arrival": "14:22", "controlled": "14:58"},
-  "casualties": {"civilian": 0, "firefighter": 0},
-  "containment": "100%",
-  "lead_officer": "Capt. Sarah Chen (Station 14)"
-}</code></pre>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- TAB 2: Template Builder -->
-          <div class="demo-tab-panel" id="tab-templates">
-            <div class="demo-template-builder-view">
-              <div class="demo-template-head">
-                <div class="demo-template-select-bar">
-                  <label for="demoTemplateSelect">Active Template:</label>
-                  <select id="demoTemplateSelect" class="demo-select">
-                    <option value="ics201">ICS 201 Incident Briefing (v3.0 - 4 Pages)</option>
-                    <option value="ics209">ICS 209 Incident Status Summary (FEMA)</option>
-                    <option value="nfirs">NFIRS 5.0 Standard Fire Module</option>
-                  </select>
-                </div>
-                <div class="demo-template-actions">
-                  <button id="demoDetectBtn" class="btn btn-primary btn-sm">
-                    <span id="demoDetectText">🔍 Run Field Detection OCR</span>
-                  </button>
-                </div>
-              </div>
-
-              <!-- Interactive Field Detection Table -->
-              <div class="demo-fields-table-wrapper">
-                <table class="demo-fields-table">
-                  <thead>
-                    <tr>
-                      <th>Field Key</th>
-                      <th>Type</th>
-                      <th>PDF Bounding Box</th>
-                      <th>AI Confidence</th>
-                      <th>Mapping Status</th>
-                    </tr>
-                  </thead>
-                  <tbody id="demoFieldsTbody">
-                    <tr>
-                      <td><span class="code-pill">incident_name</span></td>
-                      <td>Text</td>
-                      <td><code>[x:172, y:40, w:266, h:24]</code></td>
-                      <td><span class="conf-badge conf-high">99.8%</span></td>
-                      <td><span class="status-tag tag-mapped">✓ Auto-Mapped</span></td>
-                    </tr>
-                    <tr>
-                      <td><span class="code-pill">incident_number</span></td>
-                      <td>Text / ID</td>
-                      <td><code>[x:366, y:58, w:180, h:22]</code></td>
-                      <td><span class="conf-badge conf-high">100%</span></td>
-                      <td><span class="status-tag tag-mapped">✓ Auto-Mapped</span></td>
-                    </tr>
-                    <tr>
-                      <td><span class="code-pill">date_initiated</span></td>
-                      <td>DateTime</td>
-                      <td><code>[x:480, y:74, w:140, h:22]</code></td>
-                      <td><span class="conf-badge conf-high">99.5%</span></td>
-                      <td><span class="status-tag tag-mapped">✓ Auto-Mapped</span></td>
-                    </tr>
-                    <tr>
-                      <td><span class="code-pill">commander_agency</span></td>
-                      <td>Text</td>
-                      <td><code>[x:213, y:74, w:210, h:22]</code></td>
-                      <td><span class="conf-badge conf-high">98.9%</span></td>
-                      <td><span class="status-tag tag-mapped">✓ Auto-Mapped</span></td>
-                    </tr>
-                    <tr>
-                      <td><span class="code-pill">dispatched_units</span></td>
-                      <td>Array &lt;String&gt;</td>
-                      <td><code>[x:41, y:175, w:530, h:48]</code></td>
-                      <td><span class="conf-badge conf-high">99.2%</span></td>
-                      <td><span class="status-tag tag-mapped">✓ Auto-Mapped</span></td>
-                    </tr>
-                    <tr>
-                      <td><span class="code-pill">casualties_injuries</span></td>
-                      <td>Integer</td>
-                      <td><code>[x:41, y:230, w:240, h:22]</code></td>
-                      <td><span class="conf-badge conf-high">100%</span></td>
-                      <td><span class="status-tag tag-mapped">✓ Auto-Mapped</span></td>
-                    </tr>
-                    <tr>
-                      <td><span class="code-pill">situation_summary</span></td>
-                      <td>Narrative</td>
-                      <td><code>[x:41, y:338, w:530, h:120]</code></td>
-                      <td><span class="conf-badge conf-high">99.7%</span></td>
-                      <td><span class="status-tag tag-mapped">✓ Auto-Mapped</span></td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="demo-template-footer">
-                <span class="demo-footer-stat">Total Fields: <strong>24 detected</strong> · 0 manual adjustments
-                  required</span>
-                <span class="demo-badge-check">Schema Synced</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- TAB 3: ZIP Code & Weather APIs (Issue #16) -->
-          <div class="demo-tab-panel" id="tab-context">
-            <div class="demo-context-grid">
-              <!-- ZIP Code Resolver -->
-              <div class="demo-context-card">
-                <div class="context-card-head">
-                  <div class="context-icon-circle" style="background: #e0f2fe; color: #0284c7;">📍</div>
-                  <div>
-                    <h3 class="context-card-title">ZIP Code &amp; Jurisdiction Resolver</h3>
-                    <p class="context-card-sub">Instant emergency response zone &amp; mutual aid routing</p>
-                  </div>
-                </div>
-
-                <div class="demo-input-group">
-                  <input type="text" id="demoZipInput" class="demo-input" value="95062"
-                    placeholder="Enter US ZIP Code (e.g. 95062, 94103, 90210)">
-                  <button id="demoZipBtn" class="btn btn-primary btn-sm">Resolve</button>
-                </div>
-
-                <div class="demo-result-box" id="demoZipResult">
-                  <div class="context-detail-row">
-                    <span class="detail-label">Fire Protection District:</span>
-                    <span class="detail-val" id="zipFpd">Central Fire District of Santa Cruz</span>
-                  </div>
-                  <div class="context-detail-row">
-                    <span class="detail-label">Assigned Station:</span>
-                    <span class="detail-val" id="zipStation">Station 14 (Live Oak / Soquel)</span>
-                  </div>
-                  <div class="context-detail-row">
-                    <span class="detail-label">State Responsibility Area (SRA):</span>
-                    <span class="detail-val" id="zipSra">CAL FIRE San Mateo-Santa Cruz Unit (CZU)</span>
-                  </div>
-                  <div class="context-detail-row">
-                    <span class="detail-label">Tactical Radio Frequency:</span>
-                    <span class="detail-val" id="zipFreq">VFIRE21 (154.280 MHz) / Command 151.445</span>
-                  </div>
-                  <div class="context-detail-row">
-                    <span class="detail-label">EMS Mutual Aid Zone:</span>
-                    <span class="detail-val" id="zipEms">Santa Cruz County EMS Zone 1</span>
-                  </div>
-                </div>
-
-                <div class="context-use-case">
-                  <strong>Use Case:</strong> Automatically populates NFIRS Section B (Location) and ICS 201 Box 2
-                  without manual GIS lookup.
-                </div>
-              </div>
-
-              <!-- Weather Telemetry API -->
-              <div class="demo-context-card">
-                <div class="context-card-head">
-                  <div class="context-icon-circle" style="background: #fef3c7; color: #d97706;">🌤️</div>
-                  <div>
-                    <h3 class="context-card-title">On-Scene Fire Weather API</h3>
-                    <p class="context-card-sub">Real-time RAWS weather telemetry via Open-Meteo</p>
-                  </div>
-                </div>
-
-                <div class="demo-input-group">
-                  <input type="text" id="demoWeatherCoords" class="demo-input" value="37.0144° N, 121.9832° W" readonly>
-                  <button id="demoWeatherBtn" class="btn btn-outline btn-sm">↻ Refresh</button>
-                </div>
-
-                <div class="weather-metrics-grid" id="demoWeatherMetrics">
-                  <div class="weather-metric-tile">
-                    <span class="weather-val" id="weatherTemp">78°F</span>
-                    <span class="weather-label">Ambient Temp</span>
-                  </div>
-                  <div class="weather-metric-tile alert-critical">
-                    <span class="weather-val" id="weatherRh">14%</span>
-                    <span class="weather-label">Relative Humidity</span>
-                  </div>
-                  <div class="weather-metric-tile">
-                    <span class="weather-val" id="weatherWind">18 mph</span>
-                    <span class="weather-label">WNW (Gusts 28)</span>
-                  </div>
-                  <div class="weather-metric-tile alert-warning">
-                    <span class="weather-val" id="weatherFwi">CRITICAL</span>
-                    <span class="weather-label">Red Flag Warning</span>
-                  </div>
-                </div>
-
-                <div class="context-use-case">
-                  <strong>Use Case:</strong> Injects live temperature, wind speed, and fuel moisture metrics directly
-                  into ICS 209 Box 6 and Wildfire Perimeter briefs.
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- TAB 4: Multi-Provider Setup & Onboarding (Issue #17) -->
-          <div class="demo-tab-panel" id="tab-providers">
-            <div class="demo-providers-view">
-
-              <!-- Architecture Summary Banner -->
-              <div class="provider-arch-callout">
-                <div class="provider-arch-text">
-                  <h3>Hybrid Multi-Provider Architecture</h3>
-                  <p>
-                    FireForm decouples the application from any single AI vendor. Run <strong>100% offline</strong> with
-                    local quantized engines (Ollama) by default, or seamlessly connect enterprise cloud models for
-                    advanced analysis.
-                  </p>
-                </div>
-                <div class="provider-arch-badge">
-                  <span>Zero Cloud Lock-in</span>
-                </div>
-              </div>
-
-              <!-- Interactive Provider Settings Simulator -->
-              <div class="demo-provider-simulator">
-                <div class="provider-nav-pills">
-                  <button class="provider-pill active" data-prov="ollama">Ollama (Local Offline)</button>
-                  <button class="provider-pill" data-prov="anthropic">Anthropic Claude</button>
-                  <button class="provider-pill" data-prov="openai">OpenAI</button>
-                  <button class="provider-pill" data-prov="groq">Groq (Ultra-Fast LPU)</button>
-                </div>
-
-                <div class="provider-config-card">
-                  <div class="provider-card-head">
-                    <div>
-                      <div class="provider-name" id="provDisplayName">Ollama Local Engine</div>
-                      <div class="provider-sub" id="provDesc">Runs locally on apparatus laptop — zero internet required
-                      </div>
-                    </div>
-                    <span class="provider-status-badge" id="provStatusBadge">● Connected &amp; Serving</span>
-                  </div>
-
-                  <div class="provider-form-grid">
-                    <div class="provider-form-field">
-                      <label>API Endpoint / Base URL</label>
-                      <input type="text" id="provUrl" class="demo-input" value="http://127.0.0.1:11434" readonly>
-                    </div>
-
-                    <div class="provider-form-field">
-                      <label>Authentication Key</label>
-                      <input type="text" id="provKey" class="demo-input" value="No API Key Required (Localhost)"
-                        readonly>
-                    </div>
-
-                    <div class="provider-form-field">
-                      <label>Active Extraction Model</label>
-                      <input type="text" id="provModel" class="demo-input" value="qwen2.5:latest (4-bit quantized)"
-                        readonly>
-                    </div>
-
-                    <div class="provider-form-field">
-                      <label>Measured Response Latency</label>
-                      <div class="provider-latency-stat" id="provLatency">
-                        <span class="latency-val">0.24s</span> · 0.0ms external cloud latency
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="provider-card-actions">
-                    <button id="demoTestConnBtn" class="btn btn-outline btn-sm">
-                      <span id="demoTestConnText">✓ Test Provider Connection</span>
-                    </button>
-                    <span class="provider-security-note">🔒 Data never leaves device memory</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- 3-Step Onboarding Guide -->
-              <div class="provider-onboarding-steps">
-                <div class="onboarding-step-card">
-                  <div class="step-num">1</div>
-                  <h4>Install or Connect</h4>
-                  <p>Run Ollama locally for zero cost, or paste your team’s existing OpenAI/Anthropic API key in
-                    Settings.</p>
-                </div>
-
-                <div class="onboarding-step-card">
-                  <div class="step-num">2</div>
-                  <h4>Per-Task Routing</h4>
-                  <p>Assign fast local models for real-time field extraction, and switch to multi-modal models when
-                    drone photos are attached.</p>
-                </div>
-
-                <div class="onboarding-step-card">
-                  <div class="step-num">3</div>
-                  <h4>Zero-Leak Isolation</h4>
-                  <p>Incident transcripts, victim names, and medical notes are shielded behind strict local process
-                    isolation.</p>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3-Column Bento Grid ("Plan projects and track tasks effortlessly" style) -->
-  <section class="bento-section">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-pill">Core Features</span>
-        <h2 class="section-title">Plan incident logs and track filings effortlessly</h2>
-        <p class="section-subtitle">
-          Modern administrative tools crafted to keep responders organized without the headaches of rigid government
-          software.
-        </p>
-      </div>
-
-      <div class="bento-grid">
-        <!-- Card 1: Smart PDF Conversion -->
-        <div class="bento-card">
-          <div class="bento-card-visual">
-            <div class="mini-pdf-box">
-              <div style="display: flex; justify-content: space-between; align-items: center;">
-                <span class="mini-badge-highlight">Non-Fillable PDF</span>
-                <span style="font-size: 0.72rem; color: #10b981; font-weight: 700;">→ Auto-Detected</span>
-              </div>
-              <div class="mini-skeleton-line" style="width: 70%;"></div>
-              <div class="mini-skeleton-line" style="width: 100%;"></div>
-              <div class="mini-skeleton-line" style="width: 85%;"></div>
-              <div
-                style="background: #ecfdf5; border: 1px dashed #059669; padding: 6px; border-radius: 6px; font-size: 0.7rem; color: #065f46; font-weight: 600;">
-                ✓ 24 Form Fields Converted to Schema
-              </div>
-            </div>
-          </div>
-          <h3 class="bento-card-title">Smart PDF Conversion</h3>
-          <p class="bento-card-desc">
-            Instantly turn flat, scanned or non-fillable legacy PDFs into standard editable templates with automated
-            field boundary recognition.
-          </p>
-        </div>
-
-        <!-- Card 2: Local AI Engine -->
-        <div class="bento-card">
-          <div class="bento-card-visual">
-            <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;">
-              <div
-                style="width: 48px; height: 48px; border-radius: 12px; background: #fff7ed; border: 1px solid #ffedd5; display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">
-                🤖
-              </div>
-              <span style="font-size: 0.78rem; font-weight: 700; color: #0f172a;">Mistral 7B via Ollama</span>
-              <span style="font-size: 0.7rem; color: #64748b; font-family: var(--font-mono);">0.0ms Cloud Latency · $0
-                Token Cost</span>
-            </div>
-          </div>
-          <h3 class="bento-card-title">Local Privacy Engine</h3>
-          <p class="bento-card-desc">
-            Run open-source LLMs directly on your apparatus laptop. Process incident narratives without Wi-Fi, keeping
-            data secure and HIPAA-compliant.
-          </p>
-        </div>
-
-        <!-- Card 3: Multi-Agency Export -->
-        <div class="bento-card">
-          <div class="bento-card-visual">
-            <div style="display: flex; flex-direction: column; gap: 6px; width: 100%;">
-              <div
-                style="display: flex; align-items: center; justify-content: space-between; font-size: 0.72rem; font-weight: 600; color: #475569;">
-                <span>Exporting Agency Package</span>
-                <span style="color: #059669;">100%</span>
-              </div>
-              <div style="height: 6px; background: #e2e8f0; border-radius: 9999px; overflow: hidden;">
-                <div style="width: 100%; height: 100%; background: #10b981;"></div>
-              </div>
-              <span style="font-size: 0.68rem; color: #64748b; margin-top: 4px;">✓ CalFire Wildfire Log &nbsp;·&nbsp; ✓
-                County Sheriff Incident</span>
-            </div>
-          </div>
-          <h3 class="bento-card-title">One-Click Multi-Agency Export</h3>
-          <p class="bento-card-desc">
-            Bundle and digitally sign official PDFs across Sheriff, Fire, and Medical dispatch in a single click with
-            pre-validated data integrity.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Integration Showcase ("Organize work and boost team productivity" style) -->
-  <section class="integration-stack-section" id="agencies">
-    <div class="container">
-      <div class="integration-grid">
-        <!-- Left Column -->
-        <div class="integration-content-left">
-          <span class="section-pill">Interoperability</span>
-          <h2 class="section-title">Seamless compliance across every regional agency</h2>
-          <p class="section-subtitle">
-            From municipal fire stations to county sheriffs and state emergency operations, FireForm bridges fragmented
-            filing requirements.
-          </p>
-          <div style="display: flex; gap: 12px; margin-top: 24px;">
-            <a href="download.html" class="btn btn-primary">Get Started Free</a>
-            <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
-              class="btn btn-secondary">View Source Code</a>
-          </div>
-
-          <div class="social-proof-counter">
-            <div class="avatar-stack">
-              <div class="avatar-stack-item">🚒</div>
-              <div class="avatar-stack-item">⭐</div>
-              <div class="avatar-stack-item">🚑</div>
-            </div>
-            <div class="proof-text">
-              Trusted by first responders across California.<br>
-              <strong>Over 1,200+ hours saved</strong> in field simulations.
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Column Agency Cards Stack -->
-        <div class="integration-cards-list">
-          <div class="agency-card">
-            <div class="agency-card-left">
-              <div class="agency-card-icon" style="color: #dc2626;">🔥</div>
-              <div>
-                <div class="agency-card-title">CAL FIRE & State Marshals</div>
-                <div class="agency-card-sub">Wildfire perimeter, mutual aid logs, and apparatus dispatches</div>
-              </div>
-            </div>
-            <span class="agency-badge-pill">Template Verified</span>
-          </div>
-
-          <div class="agency-card">
-            <div class="agency-card-left">
-              <div class="agency-card-icon" style="color: #0284c7;">📋</div>
-              <div>
-                <div class="agency-card-title">NFIRS 5.0 Federal Database</div>
-                <div class="agency-card-sub">Standard USFA incident classification codes and casualties</div>
-              </div>
-            </div>
-            <span class="agency-badge-pill">Standardized</span>
-          </div>
-
-          <div class="agency-card">
-            <div class="agency-card-left">
-              <div class="agency-card-icon" style="color: #b45309;">⭐</div>
-              <div>
-                <div class="agency-card-title">County Sheriff & Local Police</div>
-                <div class="agency-card-sub">Perimeter evacuation logs and cross-jurisdictional handover</div>
-              </div>
-            </div>
-            <span class="agency-badge-pill">Cross-Filing</span>
-          </div>
-
-          <div class="agency-card">
-            <div class="agency-card-left">
-              <div class="agency-card-icon" style="color: #059669;">🚑</div>
-              <div>
-                <div class="agency-card-title">EMS & Hospital Handover</div>
-                <div class="agency-card-sub">Patient care records without cloud data exposure</div>
-              </div>
-            </div>
-            <span class="agency-badge-pill">HIPAA Ready</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- High-Fidelity Desktop App Preview Mockup Window ("Smart task management") -->
-  <section class="desktop-mockup-section">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-pill">Desktop Experience</span>
-        <h2 class="section-title">Smart incident management for modern departments</h2>
-        <p class="section-subtitle">
-          Designed specifically for fast-paced shift work. Clean, distraction-free, and hyper-responsive.
-        </p>
-        <div style="display: flex; justify-content: center; gap: 12px; margin-top: 20px;">
-          <a href="download.html" class="btn btn-primary">Download FireForm</a>
-          <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
-            class="btn btn-secondary">Star on GitHub ⭐</a>
-        </div>
-      </div>
-
-      <!-- App Window Mockup -->
-      <div class="mockup-window">
-        <!-- Window Chrome -->
-        <div class="window-chrome">
-          <div class="window-dots">
-            <div class="window-dot dot-red"></div>
-            <div class="window-dot dot-yellow"></div>
-            <div class="window-dot dot-green"></div>
-          </div>
-          <div class="window-search-bar">
-            <span>🔍</span>
-            <span>Search incident logs, templates, or audio files...</span>
-          </div>
-          <div style="display: flex; gap: 8px;">
-            <span class="brand-tag">v1.1.2</span>
-          </div>
-        </div>
-
-        <!-- Inner App Split View -->
-        <div class="mockup-inner-app">
-          <!-- Sidebar -->
-          <div class="app-sidebar">
-            <div class="sidebar-category">Operations</div>
-            <a href="#" class="sidebar-link active">
-              <span>Active Incidents</span>
-            </a>
-            <a href="#" class="sidebar-link">
-              <span>Voice Transcriber</span>
-            </a>
-            <a href="#" class="sidebar-link">
-              <span>Template Studio</span>
-            </a>
-
-            <div class="sidebar-category">Filings</div>
-            <a href="#" class="sidebar-link">
-              <span>Agency Exports</span>
-            </a>
-            <a href="#" class="sidebar-link">
-              <span>Local Database</span>
-            </a>
-            <a href="#" class="sidebar-link">
-              <span>Settings</span>
-            </a>
-          </div>
-
-          <!-- Main Viewport -->
-          <div class="app-main-viewport">
-            <div class="viewport-head">
-              <div>
-                <div class="viewport-title">Station 14 — Incident Command Dashboard</div>
-                <div style="font-size: 0.78rem; color: #64748b;">Shift B · Batt. Chief Ramirez · All local models loaded
-                </div>
-              </div>
-              <button class="btn btn-primary btn-sm">+ New Incident Memo</button>
-            </div>
-
-            <!-- Kanban/Pipeline Columns -->
-            <div class="kanban-cards-row">
-              <div class="kanban-column">
-                <div class="column-title">
-                  <span>Voice Input (1)</span>
-                  <span style="font-weight: 800;">●</span>
-                </div>
-                <div class="kanban-card">
-                  <div class="kanban-card-title">Inc #2024-887 · Brush Fire</div>
-                  <div style="font-size: 0.74rem; color: #475569;">E14, Water Tender 2 · Highway 9 Mile 14</div>
-                  <div class="kanban-card-meta">
-                    <span style="color: #ea580c; font-weight: 600;">Transcribing...</span>
-                    <span>1m ago</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="kanban-column">
-                <div class="column-title">
-                  <span>In Progress Extraction (1)</span>
-                  <span style="font-weight: 800;">●</span>
-                </div>
-                <div class="kanban-card">
-                  <div class="kanban-card-title">Inc #2024-885 · MVC Vehicle Extrication</div>
-                  <div style="font-size: 0.74rem; color: #475569;">E14, Medic 8 · Ocean St / Water St</div>
-                  <div class="kanban-card-meta">
-                    <span style="color: #2563eb; font-weight: 600;">Mapping fields</span>
-                    <span>14m ago</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="kanban-column">
-                <div class="column-title">
-                  <span>Completed & Filed (2)</span>
-                  <span style="font-weight: 800;">●</span>
-                </div>
-                <div class="kanban-card">
-                  <div class="kanban-card-title">Inc #2024-884 · Structure Fire</div>
-                  <div style="font-size: 0.74rem; color: #475569;">742 Evergreen Terr · 4 agency PDFs exported</div>
-                  <div class="kanban-card-meta">
-                    <span style="color: #059669; font-weight: 600;">✓ Filed & Signed</span>
-                    <span>32m ago</span>
-                  </div>
-                </div>
-                <div class="kanban-card">
-                  <div class="kanban-card-title">Inc #2024-881 · Commercial Alarm</div>
-                  <div style="font-size: 0.74rem; color: #475569;">Pacific Ave Mall · False alarm confirmed</div>
-                  <div class="kanban-card-meta">
-                    <span style="color: #059669; font-weight: 600;">✓ Filed & Signed</span>
-                    <span>2h ago</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA Banner Section (Directs to Dedicated Download Page) -->
   <section class="cta-banner-section">
     <div class="container">
       <div class="cta-banner-box">
         <div class="cta-banner-content">
-          <span class="section-pill"
-            style="background: rgba(249, 87, 56, 0.12); color: var(--color-accent-flame); margin-bottom: 12px;">Official
-            Release v1.1.2</span>
-          <h2 class="cta-title">Ready to eliminate incident paperwork?</h2>
-          <p class="cta-subtitle">
-            Download FireForm for macOS, Windows, and Linux. 100% offline, private, and open-source.
-          </p>
+          <span class="section-pill cta-pill">Release v1.1.2</span>
+          <h2 class="cta-title">Try FireForm</h2>
+          <p class="cta-subtitle">Free and open source for macOS, Windows and Linux.</p>
         </div>
         <div class="cta-banner-actions">
-          <a href="download.html" class="btn btn-primary btn-lg">
-            <span>Download Desktop App →</span>
-          </a>
+          <a href="download.html" class="btn btn-primary btn-lg">Download</a>
           <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
-            class="btn btn-secondary btn-lg">
-            <span>View Source on GitHub</span>
-          </a>
+            class="btn btn-secondary btn-lg">GitHub</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Creators & Team Section -->
-  <section class="creators-section" id="creators">
+  <section class="creators-section" id="team">
     <div class="container">
       <div class="section-head">
-        <span class="section-pill">Project Creators &amp; Community</span>
-        <h2 class="section-title">The team behind FireForm</h2>
+        <span class="section-pill">Team</span>
+        <h2 class="section-title">Who works on FireForm</h2>
         <p class="section-subtitle">
-          FireForm was born at the United Nations Reboot the Earth hackathon and is continuously developed by
-          open-source engineers passionate about first responders.
+          FireForm is built by volunteers. It started at the Reboot the Earth hackathon, where the original team,
+          Juan Álvarez Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc Vergés and Jan Sans, won 1st place.
         </p>
       </div>
 
       <div class="creators-grid">
-        <!-- 1. Marc Vergés -->
         <div class="creator-card">
           <div class="creator-avatar-wrap">
             <img src="https://avatars.githubusercontent.com/u/64635335" alt="Marc Vergés" class="creator-avatar">
-            <span class="creator-badge-role">Co-Creator</span>
+            <span class="creator-badge-role">Maintainer</span>
           </div>
           <h3 class="creator-name">Marc Vergés</h3>
-          <div class="creator-role">Co-Creator &amp; Full-Stack Architect</div>
-          <p class="creator-bio">
-            Co-founded FireForm at Reboot the Earth. Architected the local LLM pipeline, WebSocket streaming gateway,
-            and cross-platform desktop runtime.
-          </p>
+          <div class="creator-role">Full-stack</div>
+          <p class="creator-bio">Works on the LLM pipeline and the desktop app.</p>
           <a href="https://www.linkedin.com/in/marc-verg%C3%A9s/" target="_blank" rel="noopener noreferrer"
             class="creator-linkedin-link">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
               <path
                 d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
             </svg>
-            <span>LinkedIn Profile</span>
+            <span>LinkedIn</span>
           </a>
         </div>
 
-        <!-- 2. Vincent Harkins -->
         <div class="creator-card">
           <div class="creator-avatar-wrap">
             <img src="https://avatars.githubusercontent.com/u/105030530" alt="Vincent Harkins" class="creator-avatar">
-            <span class="creator-badge-role">Co-Creator</span>
+            <span class="creator-badge-role">Maintainer</span>
           </div>
           <h3 class="creator-name">Vincent Harkins</h3>
-          <div class="creator-role">Co-Creator &amp; ML Systems Engineer</div>
-          <p class="creator-bio">
-            Co-founded FireForm at Reboot the Earth. Spearheaded AI model extraction benchmarks, field mapping logic,
-            and emergency responder user research.
-          </p>
+          <div class="creator-role">ML systems</div>
+          <p class="creator-bio">Works on extraction benchmarks and field mapping.</p>
           <a href="https://www.linkedin.com/in/vincent-harkins-060a4426b/" target="_blank" rel="noopener noreferrer"
             class="creator-linkedin-link">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
               <path
                 d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
             </svg>
-            <span>LinkedIn Profile</span>
+            <span>LinkedIn</span>
           </a>
         </div>
 
-        <!-- 3. Maintainers -->
         <div class="creator-card">
           <div class="creator-avatar-wrap">
             <div class="maintainers-avatar-stack">
@@ -1150,18 +305,9 @@
           </div>
           <h3 class="creator-name">Maintainers</h3>
           <div class="creator-role">Chetan R · Abhishek Kumar · Ali Usman</div>
-          <p class="creator-bio">
-            Driving active repository health, Electron desktop stability, CI/CD automated release pipelines, and
-            frontend features across the FireForm ecosystem.
-          </p>
-          <div class="maintainer-names-list">
-            <span class="maintainer-tag">Chetan R</span>
-            <span class="maintainer-tag">Abhishek Kumar</span>
-            <span class="maintainer-tag">Ali Usman</span>
-          </div>
+          <p class="creator-bio">Repository upkeep, the desktop app, release builds and frontend features.</p>
         </div>
 
-        <!-- 4. Contributors -->
         <div class="creator-card">
           <div class="creator-avatar-wrap">
             <div class="contributors-icon-box">
@@ -1175,47 +321,68 @@
             <span class="creator-badge-role badge-community">Community</span>
           </div>
           <h3 class="creator-name">Contributors</h3>
-          <div class="creator-role">Global Open Source &amp; GSoC Community</div>
+          <div class="creator-role">Open source and Google Summer of Code</div>
           <p class="creator-bio">
-            Mentored by Salesforce and supported by Google Summer of Code developers. Contributors worldwide submitting
-            agency PDF templates, translations, and patches.
+            Mentored by Salesforce, with contributors through Google Summer of Code. Contributors send templates, fixes
+            and features.
           </p>
           <a href="https://github.com/fireform-core/FireForm/blob/main/CONTRIBUTING.md" target="_blank"
             rel="noopener noreferrer" class="creator-linkedin-link creator-github-link">
-            <span>Contribute on GitHub →</span>
+            <span>Contributing guide</span>
           </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Digital Public Good & Hackathon Section -->
   <section class="dpg-banner-section">
     <div class="container">
       <div class="dpg-callout-box">
         <div class="dpg-callout-text">
-          <h3>Recognized United Nations Digital Public Good</h3>
+          <h3>Recognized Digital Public Good</h3>
           <p>
-            FireForm was born at a Silicon Valley hackathon organized by the <strong>United Nations</strong>, the
-            <strong>University of California</strong>, and <strong>CalFire</strong>. After winning 1st place in Reboot
-            the Earth, FireForm received mentorship from <strong>Salesforce</strong> and is an active participant in
-            <strong>Google Summer of Code</strong>.
+            FireForm won 1st place at Reboot the Earth, a hackathon hosted by the <strong>United Nations</strong> and
+            <strong>UC Santa Cruz</strong>. It is recognized as a Digital Public Good by the
+            <strong>Digital Public Goods Alliance</strong>.
           </p>
         </div>
         <div>
-          <a href="dpg.html" class="btn btn-secondary btn-lg" style="white-space: nowrap;">
-            Learn About UN SDGs →
-          </a>
+          <a href="dpg.html" class="btn btn-secondary btn-lg">Digital Public Good</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Modern Clean Footer -->
+  <section class="join-section" id="join">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-pill">Join us</span>
+        <h2 class="section-title">Help build FireForm</h2>
+        <p class="section-subtitle">
+          Developers, designers, first responders and anyone who fills out incident forms are welcome.
+        </p>
+      </div>
+
+      <div class="join-grid">
+        <a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer" class="join-card">
+          <span class="join-card-title">Discord</span>
+          <span class="join-card-desc">Ask questions and talk with the team.</span>
+        </a>
+        <a href="https://github.com/fireform-core" target="_blank" rel="noopener noreferrer" class="join-card">
+          <span class="join-card-title">GitHub</span>
+          <span class="join-card-desc">Code, issues and releases for the app and the backend.</span>
+        </a>
+        <a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer" class="join-card">
+          <span class="join-card-title">Weekly meeting</span>
+          <span class="join-card-desc">We meet weekly on Discord. Join the server for the current schedule.</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top-grid">
-        <!-- Brand Info -->
         <div class="footer-brand-info">
           <a href="index.html" class="brand-link">
             <div class="brand-icon-box">
@@ -1224,60 +391,50 @@
             <span>FireForm</span>
           </a>
           <p class="footer-desc">
-            An open-source, UN-recognized Digital Public Good built to eliminate administrative overhead for first
-            responders worldwide.
+            An open-source, local-first tool that turns one incident description into filled PDF forms. A recognized
+            Digital Public Good.
           </p>
-          <div style="font-size: 0.78rem; color: #94a3b8;">
-            Licensed under the MIT Open Source License.
-          </div>
         </div>
 
-        <!-- Product -->
         <div>
-          <div class="footer-col-title">Product &amp; Demos</div>
+          <div class="footer-col-title">Product</div>
           <ul class="footer-nav-list">
-            <li><a href="#demo" class="footer-nav-link">Interactive Tool Demo</a></li>
-            <li><a href="#demo" class="footer-nav-link">Voice Studio &amp; Autofill</a></li>
-            <li><a href="#demo" class="footer-nav-link">ZIP &amp; Weather APIs</a></li>
-            <li><a href="#demo" class="footer-nav-link">Multi-Provider Setup</a></li>
-            <li><a href="download.html" class="footer-nav-link">Desktop App Downloads</a></li>
+            <li><a href="index.html#how-it-works" class="footer-nav-link">How it works</a></li>
+            <li><a href="download.html" class="footer-nav-link">Download</a></li>
+            <li><a href="https://github.com/fireform-core/fireform-frontend/releases" target="_blank"
+                rel="noopener noreferrer" class="footer-nav-link">Release notes</a></li>
           </ul>
         </div>
 
-        <!-- Impact & Standards -->
         <div>
-          <div class="footer-col-title">Impact</div>
+          <div class="footer-col-title">Project</div>
           <ul class="footer-nav-list">
+            <li><a href="index.html#team" class="footer-nav-link">Team</a></li>
             <li><a href="dpg.html" class="footer-nav-link">Digital Public Good</a></li>
-            <li><a href="dpg.html#sdg16" class="footer-nav-link">SDG 16: Strong Institutions</a></li>
-            <li><a href="dpg.html#sdg11" class="footer-nav-link">SDG 11: Sustainable Cities</a></li>
-            <li><a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
-                class="footer-nav-link">Reboot the Earth</a></li>
-          </ul>
-        </div>
-
-        <!-- Resources & Legal -->
-        <div>
-          <div class="footer-col-title">Legal & Open Source</div>
-          <ul class="footer-nav-list">
-            <li><a href="privacy.html" class="footer-nav-link">Privacy Policy</a></li>
-            <li><a href="terms.html" class="footer-nav-link">Terms of Service</a></li>
-            <li><a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
-                class="footer-nav-link">GitHub Repository</a></li>
+            <li><a href="index.html#join" class="footer-nav-link">Join us</a></li>
             <li><a href="https://github.com/fireform-core/FireForm/blob/main/CONTRIBUTING.md" target="_blank"
                 rel="noopener noreferrer" class="footer-nav-link">Contributing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Links</div>
+          <ul class="footer-nav-list">
+            <li><a href="https://github.com/fireform-core" target="_blank" rel="noopener noreferrer"
+                class="footer-nav-link">GitHub</a></li>
+            <li><a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer"
+                class="footer-nav-link">Discord</a></li>
+            <li><a href="privacy.html" class="footer-nav-link">Privacy Policy</a></li>
+            <li><a href="terms.html" class="footer-nav-link">Terms of Service</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom-bar">
-        <div>
-          FireForm — A recognized Digital Public Good. Open Source, MIT License.
-        </div>
+        <div>© 2026 FireForm. A recognized Digital Public Good. Licensed under MIT.</div>
         <div class="footer-bottom-links">
           <a href="privacy.html" class="footer-nav-link">Privacy</a>
           <a href="terms.html" class="footer-nav-link">Terms</a>
-          <a href="dpg.html" class="footer-nav-link">DPG Standards</a>
           <a href="https://github.com/fireform-core/FireForm" class="footer-nav-link" target="_blank"
             rel="noopener noreferrer">GitHub</a>
         </div>

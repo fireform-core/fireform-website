@@ -1,19 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Terms of Service — FireForm</title>
-  <meta name="description" content="FireForm Terms of Service. Understand the conditions under which you may use the FireForm open-source application.">
+  <meta name="description"
+    content="FireForm Terms of Service. Understand the conditions under which you may use the FireForm open-source application.">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="stylesheet" href="styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
 </head>
+
 <body>
 
-  <!-- Top Sticky Header -->
   <header class="site-header">
     <div class="container">
       <div class="header-inner">
@@ -22,21 +26,20 @@
             <img src="assets/app-icon.png" alt="FireForm" width="30" height="30">
           </div>
           <span>FireForm</span>
-          
         </a>
 
         <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="index.html#features" class="nav-link">Features</a></li>
-          <li><a href="dpg.html" class="nav-link">DPG & SDGs</a></li>
-          <li><a href="privacy.html" class="nav-link">Privacy</a></li>
-          <li><a href="terms.html" class="nav-link" style="color: var(--color-brand-primary); font-weight: 700;">Terms</a></li>
+          <li><a href="index.html#how-it-works" class="nav-link">How it works</a></li>
+          <li><a href="index.html#team" class="nav-link">Team</a></li>
+          <li><a href="dpg.html" class="nav-link">Digital Public Good</a></li>
+          <li><a href="index.html#join" class="nav-link">Join us</a></li>
         </ul>
 
         <div class="header-actions">
-          <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
-          <a href="download.html" class="btn btn-primary btn-sm">Download App</a>
-          <button class="mobile-toggle" aria-label="Toggle navigation menu">
+          <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
+            class="btn btn-outline btn-sm">GitHub</a>
+          <a href="download.html" class="btn btn-primary btn-sm">Download</a>
+          <button class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <line x1="3" y1="12" x2="21" y2="12"></line>
               <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -48,11 +51,10 @@
     </div>
   </header>
 
-  <!-- Page Header -->
   <section class="doc-page-header">
     <div class="container container-narrow">
       <div class="hero-award-badge" style="margin-bottom: 16px;">
-        <span class="badge-stars">⚖️ Open-Source MIT</span>
+        <span class="badge-stars">Open source, MIT</span>
         <span class="badge-divider"></span>
         <span class="badge-text">Public Service Software</span>
       </div>
@@ -66,7 +68,6 @@
     </div>
   </section>
 
-  <!-- Main Content Cards -->
   <main class="doc-content-body">
     <div class="container container-narrow">
 
@@ -123,10 +124,10 @@
       <div class="doc-card">
         <h2>6. User-Generated Content & Third-Party Components</h2>
         <p>
-          FireForm processes data exclusively on your local device. You retain full ownership of all incident reports, templates, voice recordings, and any other data you create or import. We do not access, store, or transmit your data.
+          By default, FireForm processes data on your local device. You retain full ownership of all incident reports, templates, voice recordings, and any other data you create or import. We do not access or store your data. If you choose an optional cloud AI provider or use the weather or address lookups, the data needed for that request is sent to that third party (see the <a href="privacy.html" style="color: var(--color-accent-blue); font-weight: 600;">Privacy Policy</a>).
         </p>
         <p>
-          FireForm integrates with third-party software, including Ollama for local LLM inference and Whisper for voice transcription. Your use of those components is governed by their respective licenses.
+          FireForm integrates with third-party software, including Ollama for local LLM inference and faster-whisper for local voice transcription. Your use of those components is governed by their respective licenses.
         </p>
       </div>
 
@@ -140,16 +141,63 @@
     </div>
   </main>
 
-  <!-- Clean Footer -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-bottom-bar" style="border-top: none; padding-top: 0;">
-        <div>© 2026 FireForm Core. A recognized Digital Public Good. Licensed under MIT.</div>
+      <div class="footer-top-grid">
+        <div class="footer-brand-info">
+          <a href="index.html" class="brand-link">
+            <div class="brand-icon-box">
+              <img src="assets/app-icon.png" alt="FireForm" width="28" height="28">
+            </div>
+            <span>FireForm</span>
+          </a>
+          <p class="footer-desc">
+            An open-source, local-first tool that turns one incident description into filled PDF forms. A recognized
+            Digital Public Good.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Product</div>
+          <ul class="footer-nav-list">
+            <li><a href="index.html#how-it-works" class="footer-nav-link">How it works</a></li>
+            <li><a href="download.html" class="footer-nav-link">Download</a></li>
+            <li><a href="https://github.com/fireform-core/fireform-frontend/releases" target="_blank"
+                rel="noopener noreferrer" class="footer-nav-link">Release notes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Project</div>
+          <ul class="footer-nav-list">
+            <li><a href="index.html#team" class="footer-nav-link">Team</a></li>
+            <li><a href="dpg.html" class="footer-nav-link">Digital Public Good</a></li>
+            <li><a href="index.html#join" class="footer-nav-link">Join us</a></li>
+            <li><a href="https://github.com/fireform-core/FireForm/blob/main/CONTRIBUTING.md" target="_blank"
+                rel="noopener noreferrer" class="footer-nav-link">Contributing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Links</div>
+          <ul class="footer-nav-list">
+            <li><a href="https://github.com/fireform-core" target="_blank" rel="noopener noreferrer"
+                class="footer-nav-link">GitHub</a></li>
+            <li><a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer"
+                class="footer-nav-link">Discord</a></li>
+            <li><a href="privacy.html" class="footer-nav-link">Privacy Policy</a></li>
+            <li><a href="terms.html" class="footer-nav-link">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>© 2026 FireForm. A recognized Digital Public Good. Licensed under MIT.</div>
         <div class="footer-bottom-links">
-          <a href="index.html" class="footer-nav-link">Home</a>
-          <a href="dpg.html" class="footer-nav-link">DPG & SDGs</a>
           <a href="privacy.html" class="footer-nav-link">Privacy</a>
-          <a href="https://github.com/fireform-core/FireForm" class="footer-nav-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="terms.html" class="footer-nav-link">Terms</a>
+          <a href="https://github.com/fireform-core/FireForm" class="footer-nav-link" target="_blank"
+            rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
     </div>
@@ -157,4 +205,5 @@
 
   <script src="script.js"></script>
 </body>
+
 </html>

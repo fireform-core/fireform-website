@@ -1,38 +1,39 @@
 # FireForm Website
 
-[![Digital Public Good](https://img.shields.io/badge/Digital_Public_Good-United_Nations-blue.svg)](https://fireform-core.github.io/FireForm/dpg.html)
+[![Digital Public Good](https://img.shields.io/badge/Digital_Public_Good-recognized-blue.svg)](https://fireform-core.github.io/fireform-website/dpg.html)
 
-The official public website for **FireForm** — a UN-recognized Digital Public Good and **1st Place Winner** of the Reboot the Earth Hackathon, hosted by the United Nations and UC Santa Cruz.
+The public website for **FireForm**, a recognized Digital Public Good and 1st place winner of the Reboot the Earth hackathon, hosted by the United Nations and UC Santa Cruz.
 
-This repository contains the static website only. For the desktop application source code, see the [main FireForm repository](https://github.com/fireform-core/FireForm).
+This repository contains the static website only. For the app, see the [backend](https://github.com/fireform-core/FireForm) and [desktop app](https://github.com/fireform-core/fireform-frontend) repositories.
 
 ---
 
 ## About FireForm
 
-FireForm is an open-source, AI-powered system built to solve administrative overhead for first responders. When a firefighter responds to an incident, they are typically required to file the same report to multiple agencies — county sheriff, local police, emergency medical services — each using their own unique forms. This forces firefighters to spend hours at the end of their shift re-entering the same information, taking them away from critical duties.
+FireForm is an open-source, local-first tool for first responders: **report once, file everywhere**. Responders often have to file the same incident on several agencies' forms. With FireForm:
 
-FireForm solves this with a **"report once, file everywhere"** approach:
+1. You type or dictate one description of the incident.
+2. A language model extracts the values for each form field. By default this is a local model (Ollama, `qwen2.5:3b`); llama.cpp, a custom OpenAI-compatible server, or optional cloud providers (Gemini, OpenAI, Anthropic, with your own API key) can be used instead.
+3. FireForm fills your PDF forms (ICS 201 to 213 are included, or any fillable PDF you add), and you review the result before using it.
 
-1. A firefighter records a single voice memo or fills out one master field describing the incident.
-2. An open-source, locally-run LLM (Mistral via Ollama) extracts all key information into a structured JSON file.
-3. FireForm uses that single JSON object to automatically populate every required PDF template for all relevant agencies.
-
-The result is hours saved per shift, per firefighter — with no data ever leaving the local machine.
+With a local model, incident data stays on your computer. Data leaves it only if you choose a cloud provider or use the weather and address lookups; the first run downloads the model.
 
 ---
 
 ## What This Repo Contains
 
-This is a plain HTML/CSS static site serving as the public-facing presence for the FireForm project.
+Plain HTML/CSS/JS, no build step.
 
 | File | Description |
 |---|---|
-| `index.html` | Main landing page with project overview and download links for macOS, Windows, and Linux |
-| `dpg.html` | FireForm's Digital Public Good certification and UN Sustainable Development Goal (SDG) relevance |
-| `privacy.html` | Full privacy policy detailing FireForm's local-first, offline data handling and compliance with HIPAA, CCPA, and GDPR |
+| `index.html` | Landing page: how it works (real app screenshots), team, Digital Public Good, join us |
+| `download.html` | Downloads for macOS, Windows and Linux, requirements and first-time setup |
+| `dpg.html` | Digital Public Good and UN Sustainable Development Goal (SDG) relevance |
+| `privacy.html` | Privacy policy: local by default, and when data can leave the computer |
 | `terms.html` | Terms of service |
-| `styles.css` | Shared stylesheet across all pages |
+| `styles.css` | Shared stylesheet |
+| `script.js` | Header shadow and mobile navigation |
+| `assets/` | App icon, partner logos and app screenshots (`assets/screenshots/`) |
 
 ---
 

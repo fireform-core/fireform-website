@@ -1,19 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — FireForm</title>
-  <meta name="description" content="FireForm Privacy Policy. Learn how our local-first architecture protects incident and medical data by design.">
+  <meta name="description"
+    content="FireForm Privacy Policy: local by default, and exactly when data can leave your computer.">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="stylesheet" href="styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
 </head>
+
 <body>
 
-  <!-- Top Sticky Header -->
   <header class="site-header">
     <div class="container">
       <div class="header-inner">
@@ -22,21 +26,20 @@
             <img src="assets/app-icon.png" alt="FireForm" width="30" height="30">
           </div>
           <span>FireForm</span>
-          
         </a>
 
         <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="index.html#features" class="nav-link">Features</a></li>
-          <li><a href="dpg.html" class="nav-link">DPG & SDGs</a></li>
-          <li><a href="privacy.html" class="nav-link" style="color: var(--color-brand-primary); font-weight: 700;">Privacy</a></li>
-          <li><a href="download.html" class="nav-link">Downloads</a></li>
+          <li><a href="index.html#how-it-works" class="nav-link">How it works</a></li>
+          <li><a href="index.html#team" class="nav-link">Team</a></li>
+          <li><a href="dpg.html" class="nav-link">Digital Public Good</a></li>
+          <li><a href="index.html#join" class="nav-link">Join us</a></li>
         </ul>
 
         <div class="header-actions">
-          <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
-          <a href="download.html" class="btn btn-primary btn-sm">Download App</a>
-          <button class="mobile-toggle" aria-label="Toggle navigation menu">
+          <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
+            class="btn btn-outline btn-sm">GitHub</a>
+          <a href="download.html" class="btn btn-primary btn-sm">Download</a>
+          <button class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <line x1="3" y1="12" x2="21" y2="12"></line>
               <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -48,77 +51,146 @@
     </div>
   </header>
 
-  <!-- Page Header -->
   <section class="doc-page-header">
     <div class="container container-narrow">
-      <div class="hero-award-badge" style="margin-bottom: 16px;">
-        <span class="badge-stars">🔒 Privacy by Design</span>
+      <div class="hero-award-badge doc-page-badge">
+        <span class="badge-stars">Privacy by design</span>
         <span class="badge-divider"></span>
-        <span class="badge-text">100% Offline Architecture</span>
+        <span class="badge-text">Local by default</span>
       </div>
       <h1 class="doc-page-title">Privacy Policy</h1>
       <p class="doc-page-subtitle">
-        FireForm is built on the principle of local privacy. Sensitive incident notes, patient care records, and victim data never leave your device.
+        FireForm is local by default. With a local AI model, your incident notes, templates and filled forms stay on
+        your computer. This page explains when data can leave it.
       </p>
     </div>
   </section>
 
-  <!-- Main Content Cards -->
   <main class="doc-content-body">
     <div class="container container-narrow">
 
       <div class="doc-card">
         <h2>1. Local-First Architecture</h2>
         <p>
-          FireForm is a completely offline, local-first application. All processing, including voice transcription and AI-based information extraction, is performed on your local hardware using local Large Language Models (LLMs) via Ollama.
+          By default, FireForm processes everything on your computer. Information extraction uses a local Large
+          Language Model (LLM) through Ollama, and voice transcription uses faster-whisper, also running locally.
         </p>
         <p>
-          We do not use cloud APIs, we do not have central servers that collect your data, and we do not track telemetry. Therefore, we do not collect, process, or share any PII with third parties.
+          We do not run central servers that collect your data, and FireForm does not send telemetry. We do not
+          collect, process, or share your PII.
         </p>
+        <p>Data leaves your computer only in these cases:</p>
+        <ul class="doc-list">
+          <li><strong>Cloud AI providers (optional):</strong> If you add an API key for Gemini, OpenAI or Anthropic and
+            choose that provider, the incident text and form fields are sent to that provider and handled under its
+            terms and privacy policy.</li>
+          <li><strong>Weather and address lookups (optional):</strong> When you use them, FireForm sends the location
+            you entered to Open-Meteo (weather) or OpenStreetMap Nominatim (address).</li>
+          <li><strong>Downloads:</strong> On first run, FireForm downloads the AI model through Ollama. On Windows, the
+            installer can also download Ollama itself.</li>
+        </ul>
       </div>
 
       <div class="doc-card">
         <h2>2. Data Collection and Usage</h2>
         <p>
-          The only data collected by FireForm is the information you explicitly input (voice memos, text notes, and PDF templates) to generate incident reports. This data is stored locally on your device in a local SQLite database and standard JSON files. You maintain full ownership and control over this data, and can delete or export it at any time.
+          The only data FireForm handles is what you enter (voice memos, text notes, and PDF templates) to fill
+          forms. It is stored on your computer in a local database (SQLite by default) and as files. You keep full
+          ownership and control of this data, and can delete or export it at any time.
         </p>
         <p>
-          Because all data remains on your device, consent management and data subject requests are fully within the control of the user or the deploying organization (e.g., the fire department).
+          Because the data stays on your device unless you choose a cloud provider or a lookup, consent management and
+          data subject requests are within the control of the user or the deploying organization (for example, a fire
+          department).
         </p>
       </div>
 
       <div class="doc-card">
-        <h2>3. Compliance with Applicable Laws</h2>
+        <h2>3. Applicable Laws</h2>
         <p>
-          By guaranteeing that data never leaves the host machine, FireForm enables deploying organizations to easily comply with the strictest data protection and privacy laws worldwide. We specifically support compliance with:
+          FireForm is not certified under any privacy or health-data law. Keeping processing on the local computer can
+          help deploying organizations meet their own obligations, for example under:
         </p>
-        <ul style="margin-left: 20px; line-height: 1.8; color: var(--text-secondary); font-size: 0.95rem; margin-top: 10px;">
-          <li><strong>Health Insurance Portability and Accountability Act (HIPAA):</strong> By ensuring EMS and healthcare-related incident data remains entirely offline and secure on the local device.</li>
-          <li><strong>California Consumer Privacy Act (CCPA) / CPRA:</strong> No consumer data is shared or sold. The local architecture defaults to maximum privacy.</li>
-          <li><strong>General Data Protection Regulation (GDPR):</strong> Complete data minimization and localized processing ensures that no unauthorized cross-border data transfers occur, and data subjects' rights are easily managed locally.</li>
+        <ul class="doc-list">
+          <li><strong>Health Insurance Portability and Accountability Act (HIPAA):</strong> With a local model, EMS and
+            health-related incident data stays on the device. Using a cloud provider sends it to that provider; check
+            your own requirements before doing so.</li>
+          <li><strong>California Consumer Privacy Act (CCPA) / CPRA:</strong> We do not share or sell consumer data.</li>
+          <li><strong>General Data Protection Regulation (GDPR):</strong> Local processing avoids cross-border transfers
+            unless you choose a cloud provider or an online lookup.</li>
         </ul>
       </div>
 
       <div class="doc-card">
         <h2>4. Contact Us</h2>
         <p>
-          If you have any questions about this Privacy Policy or how FireForm handles data, please contact the core maintainers via our <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer" style="color: var(--color-accent-blue); font-weight: 600;">GitHub Repository</a>.
+          If you have any questions about this Privacy Policy or how FireForm handles data, please contact the
+          maintainers via our <a href="https://github.com/fireform-core/FireForm" target="_blank"
+            rel="noopener noreferrer">GitHub Repository</a> or on <a href="https://discord.gg/GjTvNXTrzP"
+            target="_blank" rel="noopener noreferrer">Discord</a>.
         </p>
       </div>
 
     </div>
   </main>
 
-  <!-- Clean Footer -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-bottom-bar" style="border-top: none; padding-top: 0;">
-        <div>© 2026 FireForm Core. A recognized Digital Public Good. Licensed under MIT.</div>
+      <div class="footer-top-grid">
+        <div class="footer-brand-info">
+          <a href="index.html" class="brand-link">
+            <div class="brand-icon-box">
+              <img src="assets/app-icon.png" alt="FireForm" width="28" height="28">
+            </div>
+            <span>FireForm</span>
+          </a>
+          <p class="footer-desc">
+            An open-source, local-first tool that turns one incident description into filled PDF forms. A recognized
+            Digital Public Good.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Product</div>
+          <ul class="footer-nav-list">
+            <li><a href="index.html#how-it-works" class="footer-nav-link">How it works</a></li>
+            <li><a href="download.html" class="footer-nav-link">Download</a></li>
+            <li><a href="https://github.com/fireform-core/fireform-frontend/releases" target="_blank"
+                rel="noopener noreferrer" class="footer-nav-link">Release notes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Project</div>
+          <ul class="footer-nav-list">
+            <li><a href="index.html#team" class="footer-nav-link">Team</a></li>
+            <li><a href="dpg.html" class="footer-nav-link">Digital Public Good</a></li>
+            <li><a href="index.html#join" class="footer-nav-link">Join us</a></li>
+            <li><a href="https://github.com/fireform-core/FireForm/blob/main/CONTRIBUTING.md" target="_blank"
+                rel="noopener noreferrer" class="footer-nav-link">Contributing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Links</div>
+          <ul class="footer-nav-list">
+            <li><a href="https://github.com/fireform-core" target="_blank" rel="noopener noreferrer"
+                class="footer-nav-link">GitHub</a></li>
+            <li><a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer"
+                class="footer-nav-link">Discord</a></li>
+            <li><a href="privacy.html" class="footer-nav-link">Privacy Policy</a></li>
+            <li><a href="terms.html" class="footer-nav-link">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>© 2026 FireForm. A recognized Digital Public Good. Licensed under MIT.</div>
         <div class="footer-bottom-links">
-          <a href="index.html" class="footer-nav-link">Home</a>
-          <a href="dpg.html" class="footer-nav-link">DPG & SDGs</a>
+          <a href="privacy.html" class="footer-nav-link">Privacy</a>
           <a href="terms.html" class="footer-nav-link">Terms</a>
-          <a href="https://github.com/fireform-core/FireForm" class="footer-nav-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/fireform-core/FireForm" class="footer-nav-link" target="_blank"
+            rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
     </div>
@@ -126,4 +198,5 @@
 
   <script src="script.js"></script>
 </body>
+
 </html>
