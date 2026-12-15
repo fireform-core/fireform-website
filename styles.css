@@ -244,8 +244,11 @@ h3 {
   height: 42px;
   max-width: 156px;
   object-fit: contain;
-  filter: grayscale(1) contrast(1.25);
-  opacity: 1;
+}
+.partners img[alt="United Nations"],
+.partners img[alt="Google Summer of Code"] {
+  height: 58px;
+  margin-block: -8px;
 }
 .partners > :nth-child(2) img {
   max-width: 134px;
@@ -910,20 +913,12 @@ footer a:hover {
   flex: 1 1 0;
   text-align: center;
 }
-.partners img[alt="Salesforce"] {
-  filter: grayscale(1) brightness(0.72);
-}
 @media (max-width: 900px) {
   .partners {
     gap: 12px;
   }
   .partners > * {
     font-size: 11px;
-  }
-}
-@media (max-width: 760px) {
-  .partners > :last-child {
-    grid-column: 1/-1;
   }
 }
 
@@ -1662,11 +1657,15 @@ code {
 .platform-icon-circle {
   display: grid;
   place-items: center;
-  background: var(--black);
-  color: var(--gold);
+  background: #fff;
+  border: 1px solid var(--line);
+  color: #000;
   width: 58px;
   height: 58px;
   border-radius: 16px;
+}
+.platform-icon-circle.windows {
+  color: #0078d4;
 }
 .platform-icon-circle svg {
   height: 30px;
