@@ -58,6 +58,8 @@ function setupStudio(modal) {
       steps[i].setAttribute("aria-pressed", String(i === current));
     });
     photo.dataset.index = current;
+    // The button's label is generic; the visible screenshot's alt text describes it.
+    photo.setAttribute("aria-describedby", screens[current].id);
     if (modal.open) {
       image.src = screens[current].src;
       image.alt = screens[current].alt;

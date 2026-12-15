@@ -4,7 +4,7 @@
 
 The public website for **FireForm**, a recognized Digital Public Good and 1st place winner of the Reboot the Earth hackathon, hosted by the United Nations and UC Santa Cruz. Salesforce provided project mentorship.
 
-This repository contains the static website only. For the app, see the [backend](https://github.com/fireform-core/FireForm) and [desktop app](https://github.com/fireform-core/fireform-frontend) repositories.
+This repository contains the static website only. For the app, see the [backend](https://github.com/fireform-core/fireform-backend) and [desktop app](https://github.com/fireform-core/fireform-frontend) repositories.
 
 ---
 
@@ -74,7 +74,7 @@ The live site is linked from the main FireForm repository as the canonical sourc
 
 ## Contributing
 
-Contributions to the website (copy improvements, accessibility fixes, new pages) are welcome. Please read the [Contributing Guide](https://github.com/fireform-core/FireForm/blob/main/CONTRIBUTING.md) and [Code of Conduct](https://github.com/fireform-core/FireForm/blob/main/CODE_OF_CONDUCT.md) in the main repository before submitting a pull request.
+Contributions to the website (copy improvements, accessibility fixes, new pages) are welcome. Please read the [Contributing Guide](https://github.com/fireform-core/fireform-backend/blob/development/CONTRIBUTING.md) and [Code of Conduct](https://github.com/fireform-core/fireform-backend/blob/development/CODE_OF_CONDUCT.md) in the main repository before submitting a pull request.
 
 ---
 

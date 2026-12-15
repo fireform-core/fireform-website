@@ -69,8 +69,8 @@
               </span>
             </h1>
             <p>
-              Type or dictate one incident report. FireForm uses AI to fill your PDF forms from those notes,
-              so you can review them before you file.
+              Type or dictate one incident report. FireForm's AI runs on your computer by default and fills
+              your PDF forms from those notes, so you can review them before you file.
             </p>
             <div class="actions">
               <a class="btn primary" href="download.html">
@@ -120,13 +120,13 @@
                 <div class="sample" data-form="ICS 201">
                   <div class="formtitle">Incident briefing (ICS 201)</div>
                   <div class="form-grid">
-                    <div class="cell col-6" data-narrative="“Empire Grade Fire, CA-CZU-004512.”">
+                    <div class="cell col-6" data-narrative="“Empire Grade Fire, DEMO-2026-0001.”">
                       1. Incident name
                       <div class="value"><mark>Empire Grade Fire</mark></div>
                     </div>
                     <div class="cell col-6">
                       2. Incident number
-                      <div class="value"><mark>CA-CZU-004512</mark></div>
+                      <div class="value"><mark>DEMO-2026-0001</mark></div>
                     </div>
                     <div class="cell col-12" data-narrative="“December 12 at 14:05.”">
                       3. Date and time initiated
@@ -164,13 +164,13 @@
                 <div class="sample" data-form="ICS 209" hidden>
                   <div class="formtitle">Incident status summary (ICS 209)</div>
                   <div class="form-grid">
-                    <div class="cell col-6" data-narrative="“Empire Grade Fire, CA-CZU-004512.”">
+                    <div class="cell col-6" data-narrative="“Empire Grade Fire, DEMO-2026-0001.”">
                       1. Incident name
                       <div class="value"><mark>Empire Grade Fire</mark></div>
                     </div>
                     <div class="cell col-6">
                       2. Incident number
-                      <div class="value"><mark>CA-CZU-004512</mark></div>
+                      <div class="value"><mark>DEMO-2026-0001</mark></div>
                     </div>
                     <div class="cell col-12" data-narrative="“Captain Dana Ortiz took command.”">
                       4. Incident commander
@@ -299,27 +299,30 @@
               </button>
             </div>
             <div class="viewer">
-              <button type="button" class="photo" data-index="0" aria-label="Enlarge Studio screenshot">
+              <button type="button" class="photo" data-index="0" aria-label="Enlarge screenshot" aria-describedby="shot-describe">
                 <img
+                  id="shot-describe"
                   src="assets/screenshots/describe.png"
                   alt="Incident notes in FireForm Studio"
                   loading="lazy"
-                  width="4880"
-                  height="2720">
+                  width="2440"
+                  height="1360">
                 <img
                   hidden
+                  id="shot-fill"
                   src="assets/screenshots/fill.png"
                   alt="FireForm Studio filling the example ICS 201"
                   loading="lazy"
-                  width="4880"
-                  height="2720">
+                  width="2440"
+                  height="1360">
                 <img
                   hidden
+                  id="shot-review"
                   src="assets/screenshots/review.png"
                   alt="Completed sample fields in the ICS 201 in FireForm Studio"
                   loading="lazy"
-                  width="4880"
-                  height="2720">
+                  width="2440"
+                  height="1360">
               </button>
               <noscript>
                 <p>
@@ -354,21 +357,21 @@
               <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-laptop" aria-hidden="true"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"></path><path d="M20.054 15.987H3.946"></path></svg>
               Local AI
             </h3>
-            Ollama runs the default model on your computer.
+            Ollama with qwen2.5:3b is the default. You can also use llama.cpp or your own OpenAI-compatible server.
           </div>
           <div>
             <h3>
               <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-cloud" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg>
               Cloud options
             </h3>
-            If you choose a cloud model, your notes go to that provider.
+            Gemini, OpenAI and Anthropic are used only if you add an API key. Your notes then go to that provider.
           </div>
           <div>
             <h3>
               <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-hard-drive" aria-hidden="true"><path d="M10 16h.01"></path><path d="M2.212 11.577a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path><path d="M21.946 12.013H2.054"></path><path d="M6 16h.01"></path></svg>
               Local storage
             </h3>
-            Files are saved locally. Weather and address lookups use the internet.
+            Files are saved locally. Weather and address lookups go online only when you click them.
           </div>
         </div>
       </section>
@@ -449,7 +452,7 @@
               </a>
               <a
                 class="smallbtn"
-                href="https://github.com/fireform-core/FireForm/blob/main/CONTRIBUTING.md"
+                href="https://github.com/fireform-core/fireform-backend/blob/development/CONTRIBUTING.md"
               >
                 <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-book-open" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"></path></svg>
                 Contributing guide
@@ -484,6 +487,7 @@
         <a href="https://discord.gg/GjTvNXTrzP">Discord</a>
         <a href="https://github.com/fireform-core">GitHub</a>
       </div>
+      <p class="wrap copyright">© 2026 FireForm. A recognized Digital Public Good. Licensed under MIT.</p>
     </footer>
     <dialog id="lightbox" aria-label="FireForm Studio example">
       <div class="lighttools">
