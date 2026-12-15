@@ -1,249 +1,253 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Digital Public Good — FireForm</title>
-  <meta name="description"
-    content="FireForm is an open-source, recognized Digital Public Good. How it relates to UN Sustainable Development Goals 16, 11 and 9 and to the DPG standard.">
-  <link rel="icon" type="image/png" href="assets/app-icon.png">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet">
-</head>
-
-<body>
-
-  <header class="site-header">
-    <div class="container">
-      <div class="header-inner">
-        <a href="index.html" class="brand-link">
-          <div class="brand-icon-box">
-            <img src="assets/app-icon.png" alt="FireForm" width="30" height="30">
-          </div>
-          <span>FireForm</span>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Public Good — FireForm</title>
+    <meta
+      name="description"
+      content="FireForm is an open-source, recognized Digital Public Good. How it relates to UN Sustainable Development Goals 16, 11 and 9 and to the DPG standard.">
+    <link rel="icon" type="image/png" href="assets/app-icon.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter.woff2" crossorigin>
+    <script defer src="script.js"></script>
+  </head>
+  <body id="top" class="document-page">
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <div class="wrap head">
+        <a class="brand" href="index.html">
+          <img src="assets/app-icon.png" alt="">
+          FireForm
         </a>
-
-        <ul class="nav-menu">
-          <li><a href="index.html#how-it-works" class="nav-link">How it works</a></li>
-          <li><a href="index.html#team" class="nav-link">Team</a></li>
-          <li><a href="dpg.html" class="nav-link">Digital Public Good</a></li>
-          <li><a href="index.html#join" class="nav-link">Join us</a></li>
-        </ul>
-
-        <div class="header-actions">
-          <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
-            class="btn btn-outline btn-sm">GitHub</a>
-          <a href="download.html" class="btn btn-primary btn-sm">Download</a>
-          <button class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="3" y1="12" x2="21" y2="12"></line>
-              <line x1="3" y1="6" x2="21" y2="6"></line>
-              <line x1="3" y1="18" x2="21" y2="18"></line>
-            </svg>
+        <nav id="nav" aria-label="Main">
+          <a href="index.html#how-it-works">How it works</a>
+          <a href="index.html#features">Features</a>
+          <a href="index.html#team">Team</a>
+          <a href="index.html#join">Community</a>
+          <a class="mobile-only" href="https://github.com/fireform-core">
+            GitHub
+            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+          </a>
+        </nav>
+        <div class="actions">
+          <a class="smallbtn git" href="https://github.com/fireform-core">
+            <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
+            GitHub
+          </a>
+          <a class="smallbtn primary" href="download.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-download" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg>
+            Download
+          </a>
+          <button
+            type="button"
+            id="menu"
+            aria-label="Navigation menu"
+            aria-expanded="false"
+            aria-controls="nav"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>
           </button>
         </div>
       </div>
-    </div>
-  </header>
+    </header>
+    <main id="content">
+      <section class="doc-page-header">
+        <div class="wrap container-narrow">
+          <div class="hero-award-badge doc-page-badge">
+            <span class="badge-stars">Recognized Digital Public Good</span>
 
-  <section class="doc-page-header">
-    <div class="container container-narrow">
-      <div class="hero-award-badge doc-page-badge">
-        <span class="badge-stars">Recognized Digital Public Good</span>
-        <span class="badge-divider"></span>
-        <span class="badge-text">Digital Public Goods Alliance</span>
-      </div>
-      <h1 class="doc-page-title">Digital Public Good &amp; SDG Relevance</h1>
-      <p class="doc-page-subtitle">
-        FireForm is recognized as a Digital Public Good by the Digital Public Goods Alliance. This page covers how it
-        relates to the UN Sustainable Development Goals and how it meets the DPG standard.
-      </p>
-    </div>
-  </section>
-
-  <main class="doc-content-body">
-    <div class="container container-narrow">
-
-      <div class="doc-card" id="sdgs">
-        <h2>Relevant Sustainable Development Goals</h2>
-
-        <div class="sdg-list">
-          <div class="sdg-item sdg-16" id="sdg16">
-            <h3>SDG 16: Peace, Justice and Strong Institutions</h3>
-            <p><strong>Target 16.6:</strong> Develop effective, accountable and transparent institutions at all levels.</p>
-            <p><strong>How FireForm contributes:</strong> Responders often file the same incident on several agencies'
-              forms. FireForm fills those forms from one description, so the same facts are entered once and appear the
-              same way on every form.</p>
+            <span class="badge-text">Digital Public Goods Alliance</span>
           </div>
-
-          <div class="sdg-item sdg-11" id="sdg11">
-            <h3>SDG 11: Sustainable Cities and Communities</h3>
-            <p><strong>Target 11.b:</strong> Increase the number of cities implementing integrated policies towards
-              disaster resilience.</p>
-            <p><strong>How FireForm contributes:</strong> Less time re-typing the same report leaves first responders
-              more time for training, prevention and response.</p>
-          </div>
-
-          <div class="sdg-item sdg-9" id="sdg9">
-            <h3>SDG 9: Industry, Innovation and Infrastructure</h3>
-            <p><strong>Target 9.4:</strong> Upgrade infrastructure to make systems resource-efficient and environmentally
-              sound.</p>
-            <p><strong>How FireForm contributes:</strong> FireForm is free, open-source software that runs on an
-              ordinary computer with open-weight AI models, so agencies can modernize paperwork without new
-              infrastructure or licenses.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="doc-card">
-        <h2>Clear Ownership &amp; Accountability</h2>
-        <p>
-          In accordance with the Digital Public Goods Alliance requirements for Open Software, the ownership and
-          accountability of the FireForm project and all its produced assets are clearly defined.
-        </p>
-        <p>
-          <strong>Accountable Entity:</strong> The intellectual property and copyright of the software code and content
-          are owned by the original core creators: Juan Álvarez Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc
-          Vergés, and Jan Sans.
-        </p>
-        <p>This ownership is publicly documented and verifiable across our project's assets:</p>
-        <ul class="doc-list">
-          <li><strong>Software License:</strong> Detailed in our public <a
-              href="https://github.com/fireform-core/FireForm/blob/main/LICENSE" target="_blank"
-              rel="noopener noreferrer">MIT License</a>.</li>
-          <li><strong>Source Repository:</strong> Explicitly stated in our <a
-              href="https://github.com/fireform-core/FireForm#readme" target="_blank" rel="noopener noreferrer">GitHub
-              README page</a>.</li>
-          <li><strong>Public Website:</strong> Documented here on our official project website.</li>
-        </ul>
-      </div>
-
-      <div class="doc-card">
-        <h2>Platform Independence &amp; Open Standards</h2>
-        <p>
-          FireForm has no mandatory proprietary dependencies or closed components that would restrict its MIT License.
-        </p>
-        <div class="doc-callout">
-          <ul class="doc-list">
-            <li><strong>Frontend:</strong> React, Electron, Node.js (declared in <code>package.json</code>).</li>
-            <li><strong>Backend:</strong> Python and FastAPI, with SQLite by default or PostgreSQL (declared in
-              <code>requirements.txt</code>).</li>
-            <li><strong>AI system:</strong> Ollama with open-weight models (default <code>qwen2.5:3b</code>), or
-              llama.cpp or any OpenAI-compatible server, all running locally. Cloud providers (Gemini, OpenAI,
-              Anthropic) are optional and only used if the user adds an API key.</li>
-            <li><strong>Voice transcription:</strong> faster-whisper, running locally.</li>
-          </ul>
-        </div>
-        <p>
-          <strong>Dependency graph (SBOM):</strong> You can view the full dependency graph on our <a
-            href="https://github.com/fireform-core/FireForm/network/dependencies" target="_blank"
-            rel="noopener noreferrer">GitHub repository</a>.
-        </p>
-      </div>
-
-      <div class="doc-card">
-        <h2>Mechanism for Extracting Data</h2>
-        <p>
-          Digital public goods must let data and content be extracted or imported in a non-proprietary format. In
-          FireForm:
-        </p>
-        <ul class="doc-list">
-          <li><strong>JSON:</strong> The values the model extracts are structured as JSON.</li>
-          <li><strong>PDF:</strong> Filled forms are standard PDF files saved on your computer.</li>
-          <li><strong>Open storage:</strong> Templates and submissions are stored in a SQLite database by default
-            (PostgreSQL is also supported), both readable with standard tools.</li>
-          <li><strong>API access:</strong> The local FastAPI backend exposes REST endpoints for programmatic access.</li>
-        </ul>
-      </div>
-
-      <div class="doc-card">
-        <h2>Privacy by Design &amp; Do No Harm</h2>
-        <p>
-          Incident reports often contain personal and medical information. FireForm is local by default: with a local
-          model, narratives, templates and filled forms stay on your computer.
-        </p>
-        <p>
-          Data leaves the computer only if the user picks a cloud AI provider (the incident text is then sent to that
-          provider) or uses the weather or address lookups. The first run downloads the AI model. FireForm has no
-          central server and no telemetry. Keeping processing local can help organizations meet their own obligations
-          under laws such as HIPAA, CCPA and GDPR; FireForm itself is not certified under any of them.
-        </p>
-        <div class="doc-card-actions">
-          <a href="privacy.html" class="btn btn-secondary">Privacy Policy</a>
-        </div>
-      </div>
-
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top-grid">
-        <div class="footer-brand-info">
-          <a href="index.html" class="brand-link">
-            <div class="brand-icon-box">
-              <img src="assets/app-icon.png" alt="FireForm" width="28" height="28">
-            </div>
-            <span>FireForm</span>
-          </a>
-          <p class="footer-desc">
-            An open-source, local-first tool that turns one incident description into filled PDF forms. A recognized
-            Digital Public Good.
+          <h1 class="doc-page-title">Digital Public Good &amp; SDG Relevance</h1>
+          <p class="doc-page-subtitle">
+            The Digital Public Goods Alliance
+            <a href="https://www.digitalpublicgoods.net/r/fireform">recognizes FireForm as a Digital Public Good</a>. This page covers how it relates to the UN Sustainable Development Goals and how it meets the
+            DPG standard.
           </p>
         </div>
+      </section>
 
-        <div>
-          <div class="footer-col-title">Product</div>
-          <ul class="footer-nav-list">
-            <li><a href="index.html#how-it-works" class="footer-nav-link">How it works</a></li>
-            <li><a href="download.html" class="footer-nav-link">Download</a></li>
-            <li><a href="https://github.com/fireform-core/fireform-frontend/releases" target="_blank"
-                rel="noopener noreferrer" class="footer-nav-link">Release notes</a></li>
-          </ul>
-        </div>
+      <div class="doc-content-body">
+        <div class="wrap container-narrow">
+          <div class="doc-card" id="sdgs">
+            <h2>Relevant Sustainable Development Goals</h2>
 
-        <div>
-          <div class="footer-col-title">Project</div>
-          <ul class="footer-nav-list">
-            <li><a href="index.html#team" class="footer-nav-link">Team</a></li>
-            <li><a href="dpg.html" class="footer-nav-link">Digital Public Good</a></li>
-            <li><a href="index.html#join" class="footer-nav-link">Join us</a></li>
-            <li><a href="https://github.com/fireform-core/FireForm/blob/main/CONTRIBUTING.md" target="_blank"
-                rel="noopener noreferrer" class="footer-nav-link">Contributing</a></li>
-          </ul>
-        </div>
+            <div class="sdg-list">
+              <div class="sdg-item sdg-16" id="sdg16">
+                <h3>SDG 16: Peace, Justice and Strong Institutions</h3>
+                <p>
+                  <strong>Target 16.6:</strong>
+                  Develop effective, accountable and transparent institutions at all levels.
+                </p>
+                <p>
+                  <strong>How FireForm contributes:</strong>
+                  Responders often file the same incident on several agencies' forms. FireForm fills those
+                  forms from one description, so the same facts are entered once and appear the same way on
+                  every form.
+                </p>
+              </div>
 
-        <div>
-          <div class="footer-col-title">Links</div>
-          <ul class="footer-nav-list">
-            <li><a href="https://github.com/fireform-core" target="_blank" rel="noopener noreferrer"
-                class="footer-nav-link">GitHub</a></li>
-            <li><a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer"
-                class="footer-nav-link">Discord</a></li>
-            <li><a href="privacy.html" class="footer-nav-link">Privacy Policy</a></li>
-            <li><a href="terms.html" class="footer-nav-link">Terms of Service</a></li>
-          </ul>
+              <div class="sdg-item sdg-11" id="sdg11">
+                <h3>SDG 11: Sustainable Cities and Communities</h3>
+                <p>
+                  <strong>Target 11.b:</strong>
+                  Increase the number of cities implementing integrated policies towards disaster
+                  resilience.
+                </p>
+                <p>
+                  <strong>How FireForm contributes:</strong>
+                  Less time re-typing the same report leaves first responders more time for training,
+                  prevention and response.
+                </p>
+              </div>
+
+              <div class="sdg-item sdg-9" id="sdg9">
+                <h3>SDG 9: Industry, Innovation and Infrastructure</h3>
+                <p>
+                  <strong>Target 9.4:</strong>
+                  Upgrade infrastructure to make systems resource-efficient and environmentally sound.
+                </p>
+                <p>
+                  <strong>How FireForm contributes:</strong>
+                  FireForm is free, open-source software that runs on an ordinary computer with open-weight
+                  AI models, so agencies can modernize paperwork without new infrastructure or licenses.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="doc-card">
+            <h2>Clear Ownership &amp; Accountability</h2>
+            <p>
+              In accordance with the Digital Public Goods Alliance requirements for Open Software, the
+              ownership and accountability of the FireForm project and all its produced assets are clearly
+              defined.
+            </p>
+            <p>
+              <strong>Accountable Entity:</strong>
+              The intellectual property and copyright of the software code and content are owned by the
+              original core creators: Juan Álvarez Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc
+              Vergés, and Jan Sans.
+            </p>
+            <p>This ownership is publicly documented and verifiable across our project's assets:</p>
+            <ul class="doc-list">
+              <li>
+                <strong>Software License:</strong>
+                Detailed in our public
+                <a href="https://github.com/fireform-core/FireForm/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>.
+              </li>
+              <li>
+                <strong>Source Repository:</strong>
+                Explicitly stated in our
+                <a href="https://github.com/fireform-core/FireForm#readme" target="_blank" rel="noopener noreferrer">GitHub README page</a>.
+              </li>
+              <li>
+                <strong>Public Website:</strong>
+                Documented here on our official project website.
+              </li>
+            </ul>
+          </div>
+
+          <div class="doc-card">
+            <h2>Platform Independence &amp; Open Standards</h2>
+            <p>
+              FireForm has no mandatory proprietary dependencies or closed components that would restrict
+              its MIT License.
+            </p>
+            <div class="doc-callout">
+              <ul class="doc-list">
+                <li>
+                  <strong>Frontend:</strong>
+                  React, Electron, Node.js (declared in
+                  <code>package.json</code>).
+                </li>
+                <li>
+                  <strong>Backend:</strong>
+                  Python and FastAPI, with SQLite by default or PostgreSQL (declared in
+                  <code>requirements.txt</code>).
+                </li>
+                <li>
+                  <strong>AI system:</strong>
+                  Ollama with open-weight models (default
+                  <code>qwen2.5:3b</code>), or llama.cpp or any OpenAI-compatible server, with the server location set by the user.
+                  Cloud providers (Gemini, OpenAI, Anthropic) are optional and only used if the user adds an
+                  API key.
+                </li>
+                <li>
+                  <strong>Voice transcription:</strong>
+                  faster-whisper, running locally.
+                </li>
+              </ul>
+            </div>
+            <p>
+              <strong>Dependency graph (SBOM):</strong>
+              You can view the full dependency graph on our
+              <a href="https://github.com/fireform-core/FireForm/network/dependencies" target="_blank" rel="noopener noreferrer">GitHub repository</a>.
+            </p>
+          </div>
+
+          <div class="doc-card">
+            <h2>Mechanism for Extracting Data</h2>
+            <p>
+              Digital public goods must let data and content be extracted or imported in a non-proprietary
+              format. In FireForm:
+            </p>
+            <ul class="doc-list">
+              <li>
+                <strong>JSON:</strong>
+                The values the model extracts are structured as JSON.
+              </li>
+              <li>
+                <strong>PDF:</strong>
+                Filled forms are standard PDF files saved on your computer.
+              </li>
+              <li>
+                <strong>Open storage:</strong>
+                Templates and submissions are stored in a SQLite database by default (PostgreSQL is also
+                supported), both readable with standard tools.
+              </li>
+              <li>
+                <strong>API access:</strong>
+                The local FastAPI backend exposes REST endpoints for programmatic access.
+              </li>
+            </ul>
+          </div>
+
+          <div class="doc-card">
+            <h2>Privacy by Design &amp; Do No Harm</h2>
+            <p>
+              Incident reports often contain personal and medical information. FireForm is local by default:
+              with a local model, narratives, templates and filled forms stay on your computer.
+            </p>
+            <p>
+              If the user chooses a cloud provider or a model server on another machine, FireForm sends
+              incident text and form fields to that service. Weather and address lookups send location
+              data. The first run downloads the AI model. FireForm has no central server and no telemetry.
+              Keeping processing local can help
+              organizations meet their own obligations under laws such as HIPAA, CCPA and GDPR; FireForm
+              itself is not certified under any of them.
+            </p>
+            <div class="doc-card-actions">
+              <a href="privacy.html" class="btn">Privacy Policy</a>
+            </div>
+          </div>
         </div>
       </div>
-
-      <div class="footer-bottom-bar">
-        <div>© 2026 FireForm. A recognized Digital Public Good. Licensed under MIT.</div>
-        <div class="footer-bottom-links">
-          <a href="privacy.html" class="footer-nav-link">Privacy</a>
-          <a href="terms.html" class="footer-nav-link">Terms</a>
-          <a href="https://github.com/fireform-core/FireForm" class="footer-nav-link" target="_blank"
-            rel="noopener noreferrer">GitHub</a>
-        </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a class="brand" href="index.html">
+          <img src="assets/app-icon.png" alt="">
+          FireForm
+        </a>
+        <a href="dpg.html">Digital Public Good</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="https://github.com/fireform-core/fireform-frontend/releases">Release notes</a>
+        <a href="https://discord.gg/GjTvNXTrzP">Discord</a>
+        <a href="https://github.com/fireform-core">GitHub</a>
       </div>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-
+    </footer>
+  </body>
 </html>

@@ -1,448 +1,517 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Report once, file everywhere — FireForm</title>
-  <meta name="description"
-    content="FireForm is an open-source, local-first tool for first responders: describe an incident once and it fills your PDF forms. A recognized Digital Public Good.">
-  <link rel="icon" type="image/png" href="assets/app-icon.png">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet">
-</head>
-
-<body>
-
-  <header class="site-header">
-    <div class="container">
-      <div class="header-inner">
-        <a href="index.html" class="brand-link">
-          <div class="brand-icon-box">
-            <img src="assets/app-icon.png" alt="FireForm" width="30" height="30">
-          </div>
-          <span>FireForm</span>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report once, file everywhere — FireForm</title>
+    <meta
+      name="description"
+      content="FireForm is an open-source, local-first tool for first responders: describe an incident once and it fills your PDF forms. A recognized Digital Public Good.">
+    <link rel="icon" type="image/png" href="assets/app-icon.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter.woff2" crossorigin>
+    <script defer src="script.js"></script>
+  </head>
+  <body id="top" class="home">
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <div class="wrap head">
+        <a class="brand" href="index.html">
+          <img src="assets/app-icon.png" alt="">
+          FireForm
         </a>
-
-        <ul class="nav-menu">
-          <li><a href="index.html#how-it-works" class="nav-link">How it works</a></li>
-          <li><a href="index.html#team" class="nav-link">Team</a></li>
-          <li><a href="dpg.html" class="nav-link">Digital Public Good</a></li>
-          <li><a href="index.html#join" class="nav-link">Join us</a></li>
-        </ul>
-
-        <div class="header-actions">
-          <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
-            class="btn btn-outline btn-sm">GitHub</a>
-          <a href="download.html" class="btn btn-primary btn-sm">Download</a>
-          <button class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="3" y1="12" x2="21" y2="12"></line>
-              <line x1="3" y1="6" x2="21" y2="6"></line>
-              <line x1="3" y1="18" x2="21" y2="18"></line>
-            </svg>
+        <nav id="nav" aria-label="Main">
+          <a href="#how-it-works">How it works</a>
+          <a href="#features">Features</a>
+          <a href="#team">Team</a>
+          <a href="#join">Community</a>
+          <a class="mobile-only" href="https://github.com/fireform-core">
+            GitHub
+            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+          </a>
+        </nav>
+        <div class="actions">
+          <a class="smallbtn git" href="https://github.com/fireform-core">
+            <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
+            GitHub
+          </a>
+          <a class="smallbtn primary" href="download.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-download" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg>
+            Download
+          </a>
+          <button
+            type="button"
+            id="menu"
+            aria-label="Navigation menu"
+            aria-expanded="false"
+            aria-controls="nav"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>
           </button>
         </div>
       </div>
-    </div>
-  </header>
-
-  <section class="hero-section hero-split">
-    <div class="container">
-      <div class="hero-split-grid">
-
-        <div class="hero-split-left">
-          <div class="hero-award-badge">
-            <div class="badge-stars">1st place, Reboot the Earth</div>
-            <div class="badge-divider"></div>
-            <div class="badge-text">Recognized Digital Public Good</div>
-          </div>
-
-          <h1 class="hero-title">
-            Report once,<br>
-            <span class="highlight-text">file everywhere.</span>
-          </h1>
-
-          <p class="hero-subtitle">
-            Type or dictate one description of an incident. FireForm fills the fields of your PDF forms from it, and
-            you review the result before you use it. It runs on your own computer with a local AI model by default.
-          </p>
-
-          <div class="hero-actions">
-            <a href="download.html" class="btn btn-primary btn-lg">Download</a>
-            <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
-              class="btn btn-secondary btn-lg">GitHub</a>
-          </div>
-        </div>
-
-        <div class="hero-split-right">
-          <figure class="pdf-real-viewport">
-            <figcaption class="pdf-carousel-header">
-              <span class="pdf-carousel-title">
-                <span class="pdf-carousel-name">ICS 201 Incident Briefing</span>&nbsp;·&nbsp;filled by FireForm
+    </header>
+    <main id="content">
+      <section class="hero">
+        <div class="wrap split">
+          <div class="copy">
+            <div class="award">
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-trophy" aria-hidden="true"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2"></path><path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2"></path><path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3"></path><path d="M4 22h16"></path><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"></path><path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3"></path></svg>
+              <span>1st place · Reboot the Earth</span>
+              <a href="dpg.html">Digital Public Good</a>
+            </div>
+            <h1>
+              Report once,
+              <br>
+              <span>
+                file everywhere.
+                <svg aria-hidden="true" viewBox="0 0 500 28" preserveAspectRatio="none"><path d="M7 22 Q206 -2 493 12 Q281 8 74 25" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" pathLength="1" /></svg>
               </span>
-            </figcaption>
-            <div class="pdf-document-sheet">
-              <img src="assets/screenshots/ics-201-filled-output.jpg" class="pdf-real-img" width="1000" height="1294"
-                alt="Page 1 of an ICS 201 Incident Briefing filled by FireForm: incident name Empire Grade Fire, incident number CA-CZU-004512, date 12/12, time 14:05, a situation summary, and prepared by Captain Dana Ortiz.">
-            </div>
-          </figure>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="logo-cloud-section">
-    <div class="logo-cloud-label">Organizations connected to FireForm</div>
-    <div class="logo-marquee-track-wrapper">
-      <div class="logo-marquee-track">
-        <div class="logo-marquee-item"><img src="assets/united-nations-logo-png_seeklogo-247981.png"
-            alt="United Nations" height="44"></div>
-        <div class="logo-marquee-item"><img src="assets/2021-Logo-Do-3.jpg" alt="UC Santa Cruz" height="40"></div>
-        <div class="logo-marquee-item"><img src="assets/Logo_of_CAL_FIRE.svg.webp" alt="CAL FIRE" height="44"></div>
-        <div class="logo-marquee-item"><img src="assets/Salesforce.com_logo.svg.webp" alt="Salesforce" height="32">
-        </div>
-        <div class="logo-marquee-item"><img src="assets/GSoC_logo.svg.webp" alt="Google Summer of Code" height="44">
-        </div>
-        <div class="logo-marquee-item"><img src="assets/Digital_Public_Goods_Alliance_logo.png"
-            alt="Digital Public Goods Alliance" height="36"></div>
-        <div class="logo-marquee-item" aria-hidden="true"><img src="assets/united-nations-logo-png_seeklogo-247981.png"
-            alt="" height="44"></div>
-        <div class="logo-marquee-item" aria-hidden="true"><img src="assets/2021-Logo-Do-3.jpg" alt="" height="40"></div>
-        <div class="logo-marquee-item" aria-hidden="true"><img src="assets/Logo_of_CAL_FIRE.svg.webp" alt=""
-            height="44"></div>
-        <div class="logo-marquee-item" aria-hidden="true"><img src="assets/Salesforce.com_logo.svg.webp" alt=""
-            height="32"></div>
-        <div class="logo-marquee-item" aria-hidden="true"><img src="assets/GSoC_logo.svg.webp" alt="" height="44">
-        </div>
-        <div class="logo-marquee-item" aria-hidden="true"><img src="assets/Digital_Public_Goods_Alliance_logo.png"
-            alt="" height="36"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="how-section" id="how-it-works">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-pill">How it works</span>
-        <h2 class="section-title">Describe, fill, review</h2>
-        <p class="section-subtitle">
-          The screenshots below are from the FireForm desktop app, filling an ICS 201 with the default local model
-          (qwen2.5:3b through Ollama).
-        </p>
-      </div>
-
-      <ol class="how-steps">
-        <li class="how-step">
-          <div class="how-step-text">
-            <span class="how-step-num">1</span>
-            <h3>Describe the incident</h3>
-            <p>Type what happened, or dictate it. Dictation is transcribed on your computer.</p>
-          </div>
-          <figure class="how-step-shot">
-            <img src="assets/screenshots/studio-narrative.jpg" width="1440" height="900" loading="lazy"
-              alt="FireForm Studio with a blank ICS 201 on the left and a typed incident narrative about the Empire Grade Fire in the AI Form Filler panel on the right.">
-            <figcaption>Type or dictate what happened.</figcaption>
-          </figure>
-        </li>
-
-        <li class="how-step">
-          <div class="how-step-text">
-            <span class="how-step-num">2</span>
-            <h3>FireForm fills the form</h3>
+            </h1>
             <p>
-              The AI model reads your description and fills the fields it can find an answer for. Fields with no
-              answer in your description stay empty.
+              Type or dictate one incident report. FireForm uses AI to fill your PDF forms from those notes,
+              so you can review them before you file.
             </p>
-          </div>
-          <figure class="how-step-shot">
-            <img src="assets/screenshots/studio-filled.jpg" width="1440" height="900" loading="lazy"
-              alt="The same ICS 201 after filling: incident name, incident number, date and time are filled in, with a confirmation that the PDF was created.">
-            <figcaption>FireForm fills the form's fields; you review before using it.</figcaption>
-          </figure>
-        </li>
-
-        <li class="how-step">
-          <div class="how-step-text">
-            <span class="how-step-num">3</span>
-            <h3>Review and export</h3>
-            <p>
-              Check every field and correct anything the model got wrong. The filled PDF is saved on your computer,
-              ready to print or send.
-            </p>
-          </div>
-          <figure class="how-step-shot how-step-shot-page">
-            <img src="assets/screenshots/ics-201-filled-output.jpg" width="1000" height="1294" loading="lazy"
-              alt="Page 1 of the filled ICS 201 output PDF.">
-            <figcaption>The filled PDF, page 1.</figcaption>
-          </figure>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="grid-features-section" id="features">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-pill">What it does</span>
-        <h2 class="section-title">What's in the app</h2>
-      </div>
-
-      <div class="four-grid">
-        <div class="four-grid-item">
-          <div class="grid-item-metric">Your forms</div>
-          <p class="grid-item-desc">
-            Comes with ICS 201 to 213. Add any fillable PDF you use. For flat PDFs, FireForm can suggest fields to
-            make a fillable template; check it before you rely on it.
-          </p>
-        </div>
-
-        <div class="four-grid-item">
-          <div class="grid-item-metric">Local AI by default</div>
-          <p class="grid-item-desc">
-            Ollama with qwen2.5:3b is the default. You can also use llama.cpp or your own OpenAI-compatible server,
-            all running locally.
-          </p>
-        </div>
-
-        <div class="four-grid-item">
-          <div class="grid-item-metric">Optional cloud models</div>
-          <p class="grid-item-desc">
-            Gemini, OpenAI and Anthropic are used only if you add an API key. If you pick one, your incident text is
-            sent to that provider.
-          </p>
-        </div>
-
-        <div class="four-grid-item">
-          <div class="grid-item-metric">Your data stays with you</div>
-          <p class="grid-item-desc">
-            Narratives, templates and filled PDFs are stored on your computer. Weather and address lookups are
-            online and only run when you click them.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="cta-banner-section">
-    <div class="container">
-      <div class="cta-banner-box">
-        <div class="cta-banner-content">
-          <span class="section-pill cta-pill">Release v1.1.2</span>
-          <h2 class="cta-title">Try FireForm</h2>
-          <p class="cta-subtitle">Free and open source for macOS, Windows and Linux.</p>
-        </div>
-        <div class="cta-banner-actions">
-          <a href="download.html" class="btn btn-primary btn-lg">Download</a>
-          <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
-            class="btn btn-secondary btn-lg">GitHub</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="creators-section" id="team">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-pill">Team</span>
-        <h2 class="section-title">Who works on FireForm</h2>
-        <p class="section-subtitle">
-          FireForm is built by volunteers. It started at the Reboot the Earth hackathon, where the original team,
-          Juan Álvarez Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc Vergés and Jan Sans, won 1st place.
-        </p>
-      </div>
-
-      <div class="creators-grid">
-        <div class="creator-card">
-          <div class="creator-avatar-wrap">
-            <img src="https://avatars.githubusercontent.com/u/64635335" alt="Marc Vergés" class="creator-avatar">
-            <span class="creator-badge-role">Maintainer</span>
-          </div>
-          <h3 class="creator-name">Marc Vergés</h3>
-          <div class="creator-role">Full-stack</div>
-          <p class="creator-bio">Works on the LLM pipeline and the desktop app.</p>
-          <a href="https://www.linkedin.com/in/marc-verg%C3%A9s/" target="_blank" rel="noopener noreferrer"
-            class="creator-linkedin-link">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-            </svg>
-            <span>LinkedIn</span>
-          </a>
-        </div>
-
-        <div class="creator-card">
-          <div class="creator-avatar-wrap">
-            <img src="https://avatars.githubusercontent.com/u/105030530" alt="Vincent Harkins" class="creator-avatar">
-            <span class="creator-badge-role">Maintainer</span>
-          </div>
-          <h3 class="creator-name">Vincent Harkins</h3>
-          <div class="creator-role">ML systems</div>
-          <p class="creator-bio">Works on extraction benchmarks and field mapping.</p>
-          <a href="https://www.linkedin.com/in/vincent-harkins-060a4426b/" target="_blank" rel="noopener noreferrer"
-            class="creator-linkedin-link">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-            </svg>
-            <span>LinkedIn</span>
-          </a>
-        </div>
-
-        <div class="creator-card">
-          <div class="creator-avatar-wrap">
-            <div class="maintainers-avatar-stack">
-              <span class="m-avatar" title="Chetan R">CR</span>
-              <span class="m-avatar" title="Abhishek Kumar">AK</span>
-              <span class="m-avatar" title="Ali Usman">AU</span>
+            <div class="actions">
+              <a class="btn primary" href="download.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-download" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg>
+                Download free
+              </a>
+              <a href="#how-it-works" class="btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-circle-play lucide-play-circle" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"></path><circle cx="12" cy="12" r="10"></circle></svg>
+                How it works
+              </a>
             </div>
-            <span class="creator-badge-role badge-maintainer">Maintainers</span>
-          </div>
-          <h3 class="creator-name">Maintainers</h3>
-          <div class="creator-role">Chetan R · Abhishek Kumar · Ali Usman</div>
-          <p class="creator-bio">Repository upkeep, the desktop app, release builds and frontend features.</p>
-        </div>
-
-        <div class="creator-card">
-          <div class="creator-avatar-wrap">
-            <div class="contributors-icon-box">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                <circle cx="9" cy="7" r="4"></circle>
-                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-              </svg>
+            <div class="stats">
+              <span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-mic" aria-hidden="true"><path d="M12 19v3"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><rect x="9" y="2" width="6" height="13" rx="3"></rect></svg>
+                Voice or text
+              </span>
+              <span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-laptop" aria-hidden="true"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"></path><path d="M20.054 15.987H3.946"></path></svg>
+                Local by default
+              </span>
+              <span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-code-xml lucide-code-2" aria-hidden="true"><path d="m18 16 4-4-4-4"></path><path d="m6 8-4 4 4 4"></path><path d="m14.5 4-5 16"></path></svg>
+                Open source
+              </span>
             </div>
-            <span class="creator-badge-role badge-community">Community</span>
           </div>
-          <h3 class="creator-name">Contributors</h3>
-          <div class="creator-role">Open source and Google Summer of Code</div>
-          <p class="creator-bio">
-            Mentored by Salesforce, with contributors through Google Summer of Code. Contributors send templates, fixes
-            and features.
-          </p>
-          <a href="https://github.com/fireform-core/FireForm/blob/main/CONTRIBUTING.md" target="_blank"
-            rel="noopener noreferrer" class="creator-linkedin-link creator-github-link">
-            <span>Contributing guide</span>
+          <div class="demo" role="group" aria-label="Illustrative sample fields">
+            <div class="samplebar">
+              <span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-file-text" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+                <b id="which" aria-live="polite">ICS 201</b>
+                · Sample fields
+              </span>
+              <div class="pages">
+                <button type="button" id="prev" aria-label="Previous form">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-chevron-left" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+                </button>
+                <i></i>
+                <i></i>
+                <button type="button" id="next" aria-label="Next form">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                </button>
+              </div>
+            </div>
+            <div class="stack">
+              <div class="sheet">
+                <div class="sample" data-form="ICS 201">
+                  <div class="formtitle">Incident briefing (ICS 201)</div>
+                  <div class="form-grid">
+                    <div class="cell col-6" data-narrative="“Empire Grade Fire, CA-CZU-004512.”">
+                      1. Incident name
+                      <div class="value"><mark>Empire Grade Fire</mark></div>
+                    </div>
+                    <div class="cell col-6">
+                      2. Incident number
+                      <div class="value"><mark>CA-CZU-004512</mark></div>
+                    </div>
+                    <div class="cell col-12" data-narrative="“December 12 at 14:05.”">
+                      3. Date and time initiated
+                      <div class="value"><mark>December 12, 14:05</mark></div>
+                    </div>
+                    <div class="cell col-12 long" data-narrative="“Protect the power line corridor.”">
+                      7. Current and planned objectives
+                      <div class="value">
+                        <mark>Hold the fire south of Felton Empire Road and protect the power line corridor.</mark>
+                      </div>
+                    </div>
+                    <div class="cell col-12 heading">8. Current and planned actions</div>
+                    <div class="cell col-3 line" data-narrative="“Engine 14 dispatched at 14:05.”">
+                      <div class="value"><mark>14:05</mark></div>
+                    </div>
+                    <div class="cell col-9 line">
+                      <div class="value"><mark>Engine 14 dispatched</mark></div>
+                    </div>
+                    <div class="cell col-3 line" data-narrative="“At 14:18, Captain Ortiz took over.”">
+                      <div class="value"><mark>14:18</mark></div>
+                    </div>
+                    <div class="cell col-9 line">
+                      <div class="value"><mark>Captain Ortiz assumed command</mark></div>
+                    </div>
+                    <div class="cell col-7" data-narrative="“Prepared by Captain Dana Ortiz.”">
+                      6. Prepared by
+                      <div class="value"><mark>Dana Ortiz</mark></div>
+                    </div>
+                    <div class="cell col-5">
+                      Position
+                      <div class="value"><mark>Captain</mark></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="sample" data-form="ICS 209" hidden>
+                  <div class="formtitle">Incident status summary (ICS 209)</div>
+                  <div class="form-grid">
+                    <div class="cell col-6" data-narrative="“Empire Grade Fire, CA-CZU-004512.”">
+                      1. Incident name
+                      <div class="value"><mark>Empire Grade Fire</mark></div>
+                    </div>
+                    <div class="cell col-6">
+                      2. Incident number
+                      <div class="value"><mark>CA-CZU-004512</mark></div>
+                    </div>
+                    <div class="cell col-12" data-narrative="“Captain Dana Ortiz took command.”">
+                      4. Incident commander
+                      <div class="value"><mark>Dana Ortiz</mark></div>
+                    </div>
+                    <div class="cell col-12 long" data-narrative="“Off Empire Grade Road, Bonny Doon.”">
+                      Location
+                      <div class="value">
+                        <mark>Off Empire Grade Road near Bonny Doon, Santa Cruz County.</mark>
+                      </div>
+                    </div>
+                    <div class="cell col-12 heading">Incident conditions</div>
+                    <div class="cell col-3 line" data-narrative="“About three acres.”">
+                      <div class="value"><mark>Size</mark></div>
+                    </div>
+                    <div class="cell col-9 line">
+                      <div class="value"><mark>About 3 acres</mark></div>
+                    </div>
+                    <div class="cell col-3 line" data-narrative="“Southwest wind at eight mph.”">
+                      <div class="value"><mark>Wind</mark></div>
+                    </div>
+                    <div class="cell col-9 line">
+                      <div class="value"><mark>Southwest, 8 mph</mark></div>
+                    </div>
+                    <div class="cell col-7" data-narrative="“Santa Cruz County, California.”">
+                      County
+                      <div class="value"><mark>Santa Cruz</mark></div>
+                    </div>
+                    <div class="cell col-5">
+                      State
+                      <div class="value"><mark>California</mark></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="sig">
+                  <span>Sample incident</span>
+                  <span>FireForm &nbsp; / &nbsp; Preview</span>
+                </div>
+                <div id="sweep"></div>
+              </div>
+            </div>
+            <div class="voice" role="group" aria-label="Sample form animation">
+              <div class="controls">
+                <button type="button" id="toggle" aria-label="Pause animation">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-pause" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"></rect><rect x="5" y="3" width="5" height="18" rx="1"></rect></svg><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg>
+                </button>
+              </div>
+              <div class="sound">
+                <div class="wave" aria-hidden="true"></div>
+                <span id="spoken"></span>
+              </div>
+              <div class="controls">
+                <button type="button" id="replay" aria-label="Replay animation">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-rotate-ccw" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="credits">
+        <div class="wrap partners">
+          <div>
+            <img src="assets/united-nations-logo-png_seeklogo-247981.png" alt="United Nations">
+            <span>Hackathon host</span>
+          </div>
+          <div>
+            <img src="assets/2021-Logo-Do-3.jpg" alt="UC Santa Cruz">
+            <span>Hackathon host</span>
+          </div>
+          <a
+            href="https://news.ucsc.edu/2025/11/ai-solutions-wildfire-mitigation-reboot-the-earth-hackathon/"
+          >
+            <img src="assets/Salesforce.com_logo.svg.webp" alt="Salesforce">
+            <span>
+              Project mentorship
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+            </span>
+          </a>
+          <div>
+            <img src="assets/GSoC_logo.svg.webp" alt="Google Summer of Code">
+            <span>Contributor program</span>
+          </div>
+          <a href="dpg.html">
+            <img src="assets/Digital_Public_Goods_Alliance_logo.png" alt="Digital Public Goods Alliance">
+            <span>
+              DPG recognition
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+            </span>
           </a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="dpg-banner-section">
-    <div class="container">
-      <div class="dpg-callout-box">
-        <div class="dpg-callout-text">
-          <h3>Recognized Digital Public Good</h3>
+      <section id="how-it-works">
+        <div class="wrap">
+          <div class="sectiontitle">
+            <span class="over">How it works</span>
+            <h2>Describe, fill, review.</h2>
+          </div>
+          <div class="workflow">
+            <div class="steps" role="group" aria-label="Studio walkthrough">
+              <button type="button" aria-pressed="true" data-step="0">
+                <i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-mic" aria-hidden="true"><path d="M12 19v3"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><rect x="9" y="2" width="6" height="13" rx="3"></rect></svg>
+                </i>
+                <span>
+                  <strong>Describe the incident</strong>
+                  <span>
+                    Type or dictate what happened. FireForm transcribes dictation on your computer.
+                  </span>
+                </span>
+              </button>
+              <button type="button" aria-pressed="false" data-step="1">
+                <i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-scan-text" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 8h8"></path><path d="M7 12h10"></path><path d="M7 16h6"></path></svg>
+                </i>
+                <span>
+                  <strong>Fill the form</strong>
+                  <span>
+                    Choose a template. The model uses your notes to fill in the fields it can identify.
+                  </span>
+                </span>
+              </button>
+              <button type="button" aria-pressed="false" data-step="2">
+                <i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-file-check" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="m9 15 2 2 4-4"></path></svg>
+                </i>
+                <span>
+                  <strong>Review and export</strong>
+                  <span>
+                    Check the filled PDF, correct any mistakes and add missing details before sharing.
+                  </span>
+                </span>
+              </button>
+            </div>
+            <div class="viewer">
+              <button type="button" class="photo" data-index="0" aria-label="Enlarge Studio screenshot">
+                <img
+                  src="assets/screenshots/describe.png"
+                  alt="Incident notes in FireForm Studio"
+                  loading="lazy"
+                  width="4880"
+                  height="2720">
+                <img
+                  hidden
+                  src="assets/screenshots/fill.png"
+                  alt="FireForm Studio filling the example ICS 201"
+                  loading="lazy"
+                  width="4880"
+                  height="2720">
+                <img
+                  hidden
+                  src="assets/screenshots/review.png"
+                  alt="Completed sample fields in the ICS 201 in FireForm Studio"
+                  loading="lazy"
+                  width="4880"
+                  height="2720">
+              </button>
+              <noscript>
+                <p>
+                  <a href="assets/screenshots/fill.png">View the form being filled</a>
+                  ·
+                  <a href="assets/screenshots/review.png">View the result</a>
+                </p>
+              </noscript>
+              <div class="caption">
+                <span>Studio preview · v1.1.3 development build</span>
+                <button type="button" id="zoom">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-maximize-2" aria-hidden="true"><path d="M15 3h6v6"></path><path d="m21 3-7 7"></path><path d="m3 21 7-7"></path><path d="M9 21H3v-6"></path></svg>
+                  Enlarge
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="features" class="wrap">
+        <h2>What’s in the app</h2>
+        <div class="features">
+          <div>
+            <h3>
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-files" aria-hidden="true"><path d="M15 2h-4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8"></path><path d="M16.706 2.706A2.4 2.4 0 0 0 15 2v5a1 1 0 0 0 1 1h5a2.4 2.4 0 0 0-.706-1.706z"></path><path d="M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1"></path></svg>
+              PDF templates
+            </h3>
+            Use ICS forms 201 to 213 or add your own fillable PDF.
+          </div>
+          <div>
+            <h3>
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-laptop" aria-hidden="true"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"></path><path d="M20.054 15.987H3.946"></path></svg>
+              Local AI
+            </h3>
+            Ollama runs the default model on your computer.
+          </div>
+          <div>
+            <h3>
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-cloud" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg>
+              Cloud options
+            </h3>
+            If you choose a cloud model, your notes go to that provider.
+          </div>
+          <div>
+            <h3>
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-hard-drive" aria-hidden="true"><path d="M10 16h.01"></path><path d="M2.212 11.577a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path><path d="M21.946 12.013H2.054"></path><path d="M6 16h.01"></path></svg>
+              Local storage
+            </h3>
+            Files are saved locally. Weather and address lookups use the internet.
+          </div>
+        </div>
+      </section>
+      <section id="download">
+        <div class="wrap band">
+          <div>
+            <h2>Get FireForm</h2>
+            <p>Free and open source for macOS, Windows and Linux.</p>
+          </div>
+          <a class="btn gold" href="download.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-download" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg>
+            Choose your platform
+          </a>
+        </div>
+      </section>
+      <section class="wrap" id="team">
+        <div class="sectiontitle">
+          <span class="over">The team</span>
+          <h2>Who builds FireForm?</h2>
           <p>
-            FireForm won 1st place at Reboot the Earth, a hackathon hosted by the <strong>United Nations</strong> and
-            <strong>UC Santa Cruz</strong>. It is recognized as a Digital Public Good by the
-            <strong>Digital Public Goods Alliance</strong>.
+            FireForm won first place at
+            <a href="https://news.ucsc.edu/2025/11/ai-solutions-wildfire-mitigation-reboot-the-earth-hackathon/">Reboot the Earth</a>, hosted by the United Nations and UC Santa Cruz. The original team included Juan Álvarez
+            Sánchez, Manuel Carriedo Garrido, Vincent Harkins, Marc Vergés and Jan Sans. Salesforce provided
+            mentorship.
           </p>
         </div>
-        <div>
-          <a href="dpg.html" class="btn btn-secondary btn-lg">Digital Public Good</a>
+        <div class="people">
+          <div>
+            <img src="assets/team/marc.jpg" alt="">
+            <strong>Marc Vergés</strong>
+            <span>Desktop app and AI pipeline</span>
+            <a href="https://www.linkedin.com/in/marc-verg%C3%A9s/" aria-label="Marc Vergés on LinkedIn">
+              LinkedIn
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+            </a>
+          </div>
+          <div>
+            <img src="assets/team/vincent.png" alt="">
+            <strong>Vincent Harkins</strong>
+            <span>Benchmarks and field mapping</span>
+            <a
+              href="https://www.linkedin.com/in/vincent-harkins-060a4426b/"
+              aria-label="Vincent Harkins on LinkedIn"
+            >
+              LinkedIn
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+            </a>
+          </div>
+          <div>
+            <i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-wrench" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>
+            </i>
+            <strong>Maintainers</strong>
+            <span>Chetan R, Abhishek Kumar and Ali Usman</span>
+          </div>
+          <div>
+            <i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-users" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>
+            </i>
+            <strong>Contributors</strong>
+            <span>Volunteers and Google Summer of Code contributors</span>
+          </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="join-section" id="join">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-pill">Join us</span>
-        <h2 class="section-title">Help build FireForm</h2>
-        <p class="section-subtitle">
-          Developers, designers, first responders and anyone who fills out incident forms are welcome.
-        </p>
-      </div>
-
-      <div class="join-grid">
-        <a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer" class="join-card">
-          <span class="join-card-title">Discord</span>
-          <span class="join-card-desc">Ask questions and talk with the team.</span>
-        </a>
-        <a href="https://github.com/fireform-core" target="_blank" rel="noopener noreferrer" class="join-card">
-          <span class="join-card-title">GitHub</span>
-          <span class="join-card-desc">Code, issues and releases for the app and the backend.</span>
-        </a>
-        <a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer" class="join-card">
-          <span class="join-card-title">Weekly meeting</span>
-          <span class="join-card-desc">We meet weekly on Discord. Join the server for the current schedule.</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top-grid">
-        <div class="footer-brand-info">
-          <a href="index.html" class="brand-link">
-            <div class="brand-icon-box">
-              <img src="assets/app-icon.png" alt="FireForm" width="28" height="28">
+      </section>
+      <section id="join">
+        <div class="wrap join">
+          <div>
+            <span class="over">Community</span>
+            <h2>Help build FireForm.</h2>
+            <p>
+              Use incident forms? Tell us what would make them easier to fill out, or help improve the app.
+            </p>
+            <div class="actions">
+              <a class="smallbtn primary" href="https://github.com/fireform-core">
+                <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
+                GitHub
+                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+              </a>
+              <a
+                class="smallbtn"
+                href="https://github.com/fireform-core/FireForm/blob/main/CONTRIBUTING.md"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-book-open" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"></path></svg>
+                Contributing guide
+              </a>
             </div>
-            <span>FireForm</span>
-          </a>
-          <p class="footer-desc">
-            An open-source, local-first tool that turns one incident description into filled PDF forms. A recognized
-            Digital Public Good.
-          </p>
+          </div>
+          <div class="meeting">
+            <i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-calendar-days" aria-hidden="true"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path><path d="M8 13h.01"></path><path d="M12 13h.01"></path><path d="M16 13h.01"></path><path d="M8 17h.01"></path><path d="M12 17h.01"></path><path d="M16 17h.01"></path></svg>
+            </i>
+            <h3>Weekly community meeting</h3>
+            <p>Meet the team and bring your questions. Check Discord for the current day and time.</p>
+            <a href="https://discord.gg/GjTvNXTrzP" class="btn primary">
+              <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" /></svg>
+              Join us on Discord
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+            </a>
+          </div>
         </div>
-
-        <div>
-          <div class="footer-col-title">Product</div>
-          <ul class="footer-nav-list">
-            <li><a href="index.html#how-it-works" class="footer-nav-link">How it works</a></li>
-            <li><a href="download.html" class="footer-nav-link">Download</a></li>
-            <li><a href="https://github.com/fireform-core/fireform-frontend/releases" target="_blank"
-                rel="noopener noreferrer" class="footer-nav-link">Release notes</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <div class="footer-col-title">Project</div>
-          <ul class="footer-nav-list">
-            <li><a href="index.html#team" class="footer-nav-link">Team</a></li>
-            <li><a href="dpg.html" class="footer-nav-link">Digital Public Good</a></li>
-            <li><a href="index.html#join" class="footer-nav-link">Join us</a></li>
-            <li><a href="https://github.com/fireform-core/FireForm/blob/main/CONTRIBUTING.md" target="_blank"
-                rel="noopener noreferrer" class="footer-nav-link">Contributing</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <div class="footer-col-title">Links</div>
-          <ul class="footer-nav-list">
-            <li><a href="https://github.com/fireform-core" target="_blank" rel="noopener noreferrer"
-                class="footer-nav-link">GitHub</a></li>
-            <li><a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer"
-                class="footer-nav-link">Discord</a></li>
-            <li><a href="privacy.html" class="footer-nav-link">Privacy Policy</a></li>
-            <li><a href="terms.html" class="footer-nav-link">Terms of Service</a></li>
-          </ul>
-        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a class="brand" href="index.html">
+          <img src="assets/app-icon.png" alt="">
+          FireForm
+        </a>
+        <a href="dpg.html">Digital Public Good</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="https://github.com/fireform-core/fireform-frontend/releases">Release notes</a>
+        <a href="https://discord.gg/GjTvNXTrzP">Discord</a>
+        <a href="https://github.com/fireform-core">GitHub</a>
       </div>
-
-      <div class="footer-bottom-bar">
-        <div>© 2026 FireForm. A recognized Digital Public Good. Licensed under MIT.</div>
-        <div class="footer-bottom-links">
-          <a href="privacy.html" class="footer-nav-link">Privacy</a>
-          <a href="terms.html" class="footer-nav-link">Terms</a>
-          <a href="https://github.com/fireform-core/FireForm" class="footer-nav-link" target="_blank"
-            rel="noopener noreferrer">GitHub</a>
-        </div>
+    </footer>
+    <dialog id="lightbox" aria-label="FireForm Studio example">
+      <div class="lighttools">
+        <button type="button" aria-label="Previous screenshot" id="back">
+          <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-chevron-left" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+        </button>
+        <span aria-live="polite"></span>
+        <button type="button" aria-label="Next screenshot" id="forward">
+          <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+        </button>
+        <button type="button" id="magnify" aria-label="Toggle zoom">
+          <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-zoom-in" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line><line x1="11" x2="11" y1="8" y2="14"></line><line x1="8" x2="14" y1="11" y2="11"></line></svg>
+        </button>
+        <button type="button" id="close" aria-label="Close">
+          <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
       </div>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-
+      <section class="full" aria-label="Screenshot" tabindex="0">
+        <img src="assets/screenshots/describe.png" loading="lazy" alt="Studio screenshot">
+      </section>
+    </dialog>
+  </body>
 </html>

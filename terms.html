@@ -1,209 +1,186 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Terms of Service — FireForm</title>
-  <meta name="description"
-    content="FireForm Terms of Service. Understand the conditions under which you may use the FireForm open-source application.">
-  <link rel="icon" type="image/png" href="assets/app-icon.png">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet">
-</head>
-
-<body>
-
-  <header class="site-header">
-    <div class="container">
-      <div class="header-inner">
-        <a href="index.html" class="brand-link">
-          <div class="brand-icon-box">
-            <img src="assets/app-icon.png" alt="FireForm" width="30" height="30">
-          </div>
-          <span>FireForm</span>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service — FireForm</title>
+    <meta
+      name="description"
+      content="FireForm Terms of Service. Understand the conditions under which you may use the FireForm open-source application.">
+    <link rel="icon" type="image/png" href="assets/app-icon.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter.woff2" crossorigin>
+    <script defer src="script.js"></script>
+  </head>
+  <body id="top" class="document-page">
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <div class="wrap head">
+        <a class="brand" href="index.html">
+          <img src="assets/app-icon.png" alt="">
+          FireForm
         </a>
-
-        <ul class="nav-menu">
-          <li><a href="index.html#how-it-works" class="nav-link">How it works</a></li>
-          <li><a href="index.html#team" class="nav-link">Team</a></li>
-          <li><a href="dpg.html" class="nav-link">Digital Public Good</a></li>
-          <li><a href="index.html#join" class="nav-link">Join us</a></li>
-        </ul>
-
-        <div class="header-actions">
-          <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer"
-            class="btn btn-outline btn-sm">GitHub</a>
-          <a href="download.html" class="btn btn-primary btn-sm">Download</a>
-          <button class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="3" y1="12" x2="21" y2="12"></line>
-              <line x1="3" y1="6" x2="21" y2="6"></line>
-              <line x1="3" y1="18" x2="21" y2="18"></line>
-            </svg>
+        <nav id="nav" aria-label="Main">
+          <a href="index.html#how-it-works">How it works</a>
+          <a href="index.html#features">Features</a>
+          <a href="index.html#team">Team</a>
+          <a href="index.html#join">Community</a>
+          <a class="mobile-only" href="https://github.com/fireform-core">
+            GitHub
+            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+          </a>
+        </nav>
+        <div class="actions">
+          <a class="smallbtn git" href="https://github.com/fireform-core">
+            <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
+            GitHub
+          </a>
+          <a class="smallbtn primary" href="download.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-download" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg>
+            Download
+          </a>
+          <button
+            type="button"
+            id="menu"
+            aria-label="Navigation menu"
+            aria-expanded="false"
+            aria-controls="nav"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>
           </button>
         </div>
       </div>
-    </div>
-  </header>
+    </header>
+    <main id="content">
+      <section class="doc-page-header">
+        <div class="wrap container-narrow">
+          <div class="hero-award-badge">
+            <span class="badge-stars">Open source, MIT</span>
 
-  <section class="doc-page-header">
-    <div class="container container-narrow">
-      <div class="hero-award-badge" style="margin-bottom: 16px;">
-        <span class="badge-stars">Open source, MIT</span>
-        <span class="badge-divider"></span>
-        <span class="badge-text">Public Service Software</span>
-      </div>
-      <h1 class="doc-page-title">Terms of Service</h1>
-      <p class="doc-page-subtitle">
-        By downloading, installing, or using FireForm you agree to the following terms. Please read them carefully.
-      </p>
-      <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 10px;">
-        Last updated: October 2026
-      </div>
-    </div>
-  </section>
-
-  <main class="doc-content-body">
-    <div class="container container-narrow">
-
-      <div class="doc-card">
-        <h2>1. Acceptance of Terms</h2>
-        <p>
-          These Terms of Service ("Terms") govern your access to and use of the FireForm software application, source code, documentation, and related materials (collectively, the "Software"). By using the Software you confirm that you are at least 18 years old (or the age of majority in your jurisdiction) and have the legal authority to accept these Terms on behalf of yourself or the organization you represent.
-        </p>
-      </div>
-
-      <div class="doc-card">
-        <h2>2. Open-Source License</h2>
-        <p>
-          FireForm is released under the <strong>MIT License</strong>. You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software subject to the conditions stated in the LICENSE file included with every distribution and available in our <a href="https://github.com/fireform-core/FireForm/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" style="color: var(--color-accent-blue); font-weight: 600;">GitHub repository</a>.
-        </p>
-        <p>
-          Nothing in these Terms restricts rights granted to you by the MIT License; they are intended solely to clarify responsibilities and limitations not addressed by that license.
-        </p>
-      </div>
-
-      <div class="doc-card">
-        <h2>3. Permitted Use</h2>
-        <p>You may use FireForm for any lawful purpose, including:</p>
-        <ul style="margin-left: 20px; line-height: 1.8; color: var(--text-secondary); font-size: 0.95rem; margin-top: 10px;">
-          <li>Internal use by emergency services, public safety agencies, and fire departments.</li>
-          <li>Research, academic, and non-commercial projects.</li>
-          <li>Commercial deployments, provided you comply with the MIT License attribution requirements.</li>
-          <li>Developing derivative works or integrations, subject to the MIT License terms.</li>
-        </ul>
-      </div>
-
-      <div class="doc-card">
-        <h2>4. Prohibited Use</h2>
-        <p>You must not use FireForm to:</p>
-        <ul style="margin-left: 20px; line-height: 1.8; color: var(--text-secondary); font-size: 0.95rem; margin-top: 10px;">
-          <li>Violate any applicable law or regulation, including but not limited to laws governing data protection, privacy, and public safety reporting.</li>
-          <li>Intentionally generate false, fraudulent, or misleading incident reports.</li>
-          <li>Infringe the intellectual property rights of any third party.</li>
-          <li>Introduce malware, exploits, or other harmful code into the Software or its dependencies.</li>
-          <li>Use the Software in a manner that endangers the health or safety of any person.</li>
-        </ul>
-      </div>
-
-      <div class="doc-card">
-        <h2>5. No Warranty & Limitation of Liability</h2>
-        <p>
-          THE SOFTWARE IS PROVIDED <strong>"AS IS"</strong>, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
-        </p>
-        <p>
-          TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE FIREFORM CONTRIBUTORS, MAINTAINERS, SPONSORS, OR AFFILIATED ORGANIZATIONS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING OUT OF OR IN CONNECTION WITH THE USE OR INABILITY TO USE THE SOFTWARE.
-        </p>
-      </div>
-
-      <div class="doc-card">
-        <h2>6. User-Generated Content & Third-Party Components</h2>
-        <p>
-          By default, FireForm processes data on your local device. You retain full ownership of all incident reports, templates, voice recordings, and any other data you create or import. We do not access or store your data. If you choose an optional cloud AI provider or use the weather or address lookups, the data needed for that request is sent to that third party (see the <a href="privacy.html" style="color: var(--color-accent-blue); font-weight: 600;">Privacy Policy</a>).
-        </p>
-        <p>
-          FireForm integrates with third-party software, including Ollama for local LLM inference and faster-whisper for local voice transcription. Your use of those components is governed by their respective licenses.
-        </p>
-      </div>
-
-      <div class="doc-card">
-        <h2>7. Contact</h2>
-        <p>
-          If you have questions about these Terms, please reach out to the core maintainers via our <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer" style="color: var(--color-accent-blue); font-weight: 600;">GitHub Repository</a>.
-        </p>
-      </div>
-
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top-grid">
-        <div class="footer-brand-info">
-          <a href="index.html" class="brand-link">
-            <div class="brand-icon-box">
-              <img src="assets/app-icon.png" alt="FireForm" width="28" height="28">
-            </div>
-            <span>FireForm</span>
-          </a>
-          <p class="footer-desc">
-            An open-source, local-first tool that turns one incident description into filled PDF forms. A recognized
-            Digital Public Good.
+            <span class="badge-text">Public Service Software</span>
+          </div>
+          <h1 class="doc-page-title">Terms of Service</h1>
+          <p class="doc-page-subtitle">
+            By downloading, installing, or using FireForm you agree to the following terms. Please read them
+            carefully.
           </p>
+          <div class="updated">Last updated: October 2026</div>
         </div>
+      </section>
 
-        <div>
-          <div class="footer-col-title">Product</div>
-          <ul class="footer-nav-list">
-            <li><a href="index.html#how-it-works" class="footer-nav-link">How it works</a></li>
-            <li><a href="download.html" class="footer-nav-link">Download</a></li>
-            <li><a href="https://github.com/fireform-core/fireform-frontend/releases" target="_blank"
-                rel="noopener noreferrer" class="footer-nav-link">Release notes</a></li>
-          </ul>
-        </div>
+      <div class="doc-content-body">
+        <div class="wrap container-narrow">
+          <div class="doc-card">
+            <h2>1. Acceptance of Terms</h2>
+            <p>
+              These Terms of Service ("Terms") govern your access to and use of the FireForm software
+              application, source code, documentation, and related materials (collectively, the "Software").
+              By using the Software you confirm that you are at least 18 years old (or the age of majority
+              in your jurisdiction) and have the legal authority to accept these Terms on behalf of yourself
+              or the organization you represent.
+            </p>
+          </div>
 
-        <div>
-          <div class="footer-col-title">Project</div>
-          <ul class="footer-nav-list">
-            <li><a href="index.html#team" class="footer-nav-link">Team</a></li>
-            <li><a href="dpg.html" class="footer-nav-link">Digital Public Good</a></li>
-            <li><a href="index.html#join" class="footer-nav-link">Join us</a></li>
-            <li><a href="https://github.com/fireform-core/FireForm/blob/main/CONTRIBUTING.md" target="_blank"
-                rel="noopener noreferrer" class="footer-nav-link">Contributing</a></li>
-          </ul>
-        </div>
+          <div class="doc-card">
+            <h2>2. Open-Source License</h2>
+            <p>
+              FireForm is released under the
+              <strong>MIT License</strong>. You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+              copies of the Software subject to the conditions stated in the LICENSE file included with
+              every distribution and available in our
+              <a href="https://github.com/fireform-core/FireForm/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">GitHub repository</a>.
+            </p>
+            <p>
+              Nothing in these Terms restricts rights granted to you by the MIT License; they are intended
+              solely to clarify responsibilities and limitations not addressed by that license.
+            </p>
+          </div>
 
-        <div>
-          <div class="footer-col-title">Links</div>
-          <ul class="footer-nav-list">
-            <li><a href="https://github.com/fireform-core" target="_blank" rel="noopener noreferrer"
-                class="footer-nav-link">GitHub</a></li>
-            <li><a href="https://discord.gg/GjTvNXTrzP" target="_blank" rel="noopener noreferrer"
-                class="footer-nav-link">Discord</a></li>
-            <li><a href="privacy.html" class="footer-nav-link">Privacy Policy</a></li>
-            <li><a href="terms.html" class="footer-nav-link">Terms of Service</a></li>
-          </ul>
+          <div class="doc-card">
+            <h2>3. Permitted Use</h2>
+            <p>You may use FireForm for any lawful purpose, including:</p>
+            <ul class="doc-list">
+              <li>Internal use by emergency services, public safety agencies, and fire departments.</li>
+              <li>Research, academic, and non-commercial projects.</li>
+              <li>
+                Commercial deployments, provided you comply with the MIT License attribution requirements.
+              </li>
+              <li>Developing derivative works or integrations, subject to the MIT License terms.</li>
+            </ul>
+          </div>
+
+          <div class="doc-card">
+            <h2>4. Prohibited Use</h2>
+            <p>You must not use FireForm to:</p>
+            <ul class="doc-list">
+              <li>
+                Violate any applicable law or regulation, including but not limited to laws governing data
+                protection, privacy, and public safety reporting.
+              </li>
+              <li>Intentionally generate false, fraudulent, or misleading incident reports.</li>
+              <li>Infringe the intellectual property rights of any third party.</li>
+              <li>
+                Introduce malware, exploits, or other harmful code into the Software or its dependencies.
+              </li>
+              <li>Use the Software in a manner that endangers the health or safety of any person.</li>
+            </ul>
+          </div>
+
+          <div class="doc-card">
+            <h2>5. No Warranty &amp; Limitation of Liability</h2>
+            <p>
+              THE SOFTWARE IS PROVIDED
+              <strong>"AS IS"</strong>, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+              WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+            </p>
+            <p>
+              TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE FIREFORM
+              CONTRIBUTORS, MAINTAINERS, SPONSORS, OR AFFILIATED ORGANIZATIONS BE LIABLE FOR ANY INDIRECT,
+              INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING OUT OF OR IN CONNECTION WITH
+              THE USE OR INABILITY TO USE THE SOFTWARE.
+            </p>
+          </div>
+
+          <div class="doc-card">
+            <h2>6. User-Generated Content &amp; Third-Party Components</h2>
+            <p>
+              By default, FireForm processes data on your local device. You retain full ownership of all
+              incident reports, templates, voice recordings, and any other data you create or import. We do
+              not access or store your data. If you choose a cloud provider, a model server on another machine,
+              or a weather or address lookup, FireForm sends the data needed for that request to the
+              selected service (see the
+              <a href="privacy.html">Privacy Policy</a>).
+            </p>
+            <p>
+              FireForm integrates with third-party software, including Ollama for local LLM inference and
+              faster-whisper for local voice transcription. Your use of those components is governed by
+              their respective licenses.
+            </p>
+          </div>
+
+          <div class="doc-card">
+            <h2>7. Contact</h2>
+            <p>
+              If you have questions about these Terms, please reach out to the core maintainers via our
+              <a href="https://github.com/fireform-core/FireForm" target="_blank" rel="noopener noreferrer">GitHub Repository</a>.
+            </p>
+          </div>
         </div>
       </div>
-
-      <div class="footer-bottom-bar">
-        <div>© 2026 FireForm. A recognized Digital Public Good. Licensed under MIT.</div>
-        <div class="footer-bottom-links">
-          <a href="privacy.html" class="footer-nav-link">Privacy</a>
-          <a href="terms.html" class="footer-nav-link">Terms</a>
-          <a href="https://github.com/fireform-core/FireForm" class="footer-nav-link" target="_blank"
-            rel="noopener noreferrer">GitHub</a>
-        </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a class="brand" href="index.html">
+          <img src="assets/app-icon.png" alt="">
+          FireForm
+        </a>
+        <a href="dpg.html">Digital Public Good</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="https://github.com/fireform-core/fireform-frontend/releases">Release notes</a>
+        <a href="https://discord.gg/GjTvNXTrzP">Discord</a>
+        <a href="https://github.com/fireform-core">GitHub</a>
       </div>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-
+    </footer>
+  </body>
 </html>
