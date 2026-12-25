@@ -1,6 +1,6 @@
 # FireForm Website
 
-[![Digital Public Good](https://img.shields.io/badge/Digital_Public_Good-recognized-blue.svg)](https://fireform-core.github.io/fireform-website/dpg.html)
+[![Digital Public Good](https://img.shields.io/badge/Digital_Public_Good-recognized-blue.svg)](https://thefireform.org/dpg.html)
 
 The public website for **FireForm**, a recognized Digital Public Good and 1st place winner of the Reboot the Earth hackathon, hosted by the United Nations and UC Santa Cruz. Salesforce provided project mentorship.
 
