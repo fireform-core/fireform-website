@@ -25,12 +25,14 @@ import { TemplatePacksPage } from './pages/products/TemplatePacksPage';
 import { TemplateStudioPage } from './pages/products/TemplateStudioPage';
 import { VoiceRecognitionPage } from './pages/products/VoiceRecognitionPage';
 import { TermsPage } from './pages/TermsPage';
+import { TutorialPage } from './pages/TutorialPage';
 
 const PORTED_SUB_ROUTES: Record<Exclude<RoutePath, '/'>, ReactElement> = {
   '/download': <DownloadPage />,
   '/dpg': <DpgPage />,
   '/privacy': <PrivacyPage />,
   '/terms': <TermsPage />,
+  '/tutorial': <TutorialPage />,
   '/about': <AboutPage />,
   '/about/contribute': <AboutContributePage />,
   '/about/news': <AboutNewsPage />,

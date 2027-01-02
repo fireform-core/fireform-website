@@ -35,6 +35,7 @@ export const ALL_ROUTES = [
   '/dpg',
   '/privacy',
   '/terms',
+  '/tutorial',
   '/about',
   '/about/contribute',
   '/about/news',

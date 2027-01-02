@@ -27,7 +27,8 @@
     "howItWorks": "Cómo funciona",
     "gsoc": "GSoC",
     "about": "Acerca de",
-    "contactUs": "Contacto"
+    "contactUs": "Contacto",
+    "tutorial": "Tutorial"
   },
   "megaProducts": {
     "title": "Plataforma FireForm",
@@ -156,7 +157,7 @@
       "prevFormAria": "Formulario anterior",
       "nextFormAria": "Siguiente formulario",
       "previewLeft": "Incidente de ejemplo",
-      "previewRight": "FireForm \u00a0 / \u00a0 Vista previa",
+      "previewRight": "FireForm   /   Vista previa",
       "animationGroupAria": "Animación del formulario de ejemplo",
       "pauseAria": "Pausar animación",
       "playAria": "Reproducir animación",
@@ -332,7 +333,14 @@
         "quote": "«Partir de un contrato de API acordado antes de escribir código me enseñó cómo escalan los sistemas reales de código abierto. Separar el backend y el cliente, pasar a una base de datos de producción y mover la extracción y generación de formularios a trabajos en segundo plano cambió cómo pienso en la fiabilidad: cuando los equipos de emergencia dependen del software, cada fallo importa.»",
         "meta": "Mentores: Marc Vergés, Vincent Harkins",
         "link": "Archivo GSoC ’26 →",
-        "tags": ["Python", "FastAPI", "Docker", "Contrato OpenAPI", "LLM local", "DevOps"]
+        "tags": [
+          "Python",
+          "FastAPI",
+          "Docker",
+          "Contrato OpenAPI",
+          "LLM local",
+          "DevOps"
+        ]
       },
       "abhishek": {
         "initials": "AK",
@@ -342,7 +350,13 @@
         "quote": "«Trabajar con la OICT de la ONU y el equipo de FireForm me demostró que la ingeniería de código abierto no consiste solo en lanzar funciones, sino en diseñar herramientas offline-first que funcionen bajo limitaciones reales de hardware. Ver que nuestro pipeline alcanza un 99,5 % de fidelidad factual en formularios ICS y guiar a nuevos colaboradores cambió por completo mi enfoque del software de interés público.»",
         "meta": "Coautor del artículo de investigación de FireForm",
         "link": "Leer publicación →",
-        "tags": ["Pipelines LLM", "Benchmarks ICS", "Python", "Investigación", "Revisión de código"]
+        "tags": [
+          "Pipelines LLM",
+          "Benchmarks ICS",
+          "Python",
+          "Investigación",
+          "Revisión de código"
+        ]
       },
       "next": {
         "heading": "¿GSoC ’27?",
@@ -423,5 +437,32 @@
     "description": "No pudimos encontrar la página solicitada. Vuelve a la página principal de FireForm para explorar la plataforma.",
     "backHome": "Volver al inicio",
     "viewAllProducts": "Explorar productos"
+  },
+  "tutorial": {
+    "title": "Tu primer informe en FireForm",
+    "lead": "¿Es tu primera vez con FireForm? Sigue estos pasos en orden.",
+    "more": "Más información",
+    "steps": [
+      {
+        "title": "Instala FireForm",
+        "description": "Descarga la aplicación y completa la configuración inicial."
+      },
+      {
+        "title": "Elige una plantilla",
+        "description": "Selecciona el formulario que necesitas o configura tu propia plantilla."
+      },
+      {
+        "title": "Describe el incidente",
+        "description": "Escribe o dicta lo que ha ocurrido."
+      },
+      {
+        "title": "Rellena el formulario",
+        "description": "El modelo usa tus notas para rellenar los campos que puede identificar."
+      },
+      {
+        "title": "Revisa y exporta",
+        "description": "Comprueba el PDF, corrige errores y añade lo que falte antes de compartirlo."
+      }
+    ]
   }
 }

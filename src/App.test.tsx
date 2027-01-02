@@ -214,7 +214,7 @@ describe('FireForm website smoke tests', () => {
   );
 
   it('registers all 22 expected routes with metadata', () => {
-    expect(ALL_ROUTES).toHaveLength(22);
+    expect(ALL_ROUTES).toHaveLength(23);
     for (const route of ALL_ROUTES) {
       expect(getRouteMeta(route)).not.toBeNull();
       expect(getRouteMeta(`${route === '/' ? '' : route}/index.html`)).toEqual(getRouteMeta(route));

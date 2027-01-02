@@ -1087,5 +1087,33 @@
         ]
       }
     ]
+  },
+  "/tutorial": {
+    "file": "tutorial/index.html",
+    "title": "Your first report in FireForm | FireForm",
+    "description": "A step-by-step guide for new FireForm users.",
+    "keywords": null,
+    "author": null,
+    "robots": "index, follow",
+    "themeColor": "#18181b",
+    "canonical": "https://thefireform.org/tutorial/",
+    "og": {
+      "type": "website",
+      "siteName": "FireForm",
+      "url": "https://thefireform.org/tutorial/",
+      "title": "Your first report in FireForm | FireForm",
+      "description": "A step-by-step guide for new FireForm users.",
+      "image": "https://thefireform.org/assets/og-image.png",
+      "imageWidth": null,
+      "imageHeight": null,
+      "imageAlt": null
+    },
+    "twitter": {
+      "card": null,
+      "title": "Your first report in FireForm | FireForm",
+      "description": "A step-by-step guide for new FireForm users.",
+      "image": null
+    },
+    "jsonLd": []
   }
 }

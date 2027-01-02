@@ -256,5 +256,9 @@
       "title": "Voice-to-Text Recognition — FireForm",
       "description": "Dictate incident reports offline with FireForm's local Whisper speech-to-text engine and real-time streaming transcription."
     }
+  },
+  "/tutorial": {
+    "title": "Your first report in FireForm | FireForm",
+    "description": "New to FireForm? Follow these steps in order."
   }
 }

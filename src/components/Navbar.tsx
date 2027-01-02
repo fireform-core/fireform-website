@@ -315,6 +315,8 @@ export function Navbar() {
             </div>
           </div>
 
+          <Link to="/tutorial/">{t('nav.tutorial')}</Link>
+
           {isHome ? (
             <>
               <a href={anchorHref('how-it-works')}>{t('nav.howItWorks')}</a>

@@ -256,5 +256,9 @@
       "title": "Reconocimiento de voz a texto — FireForm",
       "description": "Dicta informes de incidentes sin conexión con el motor local Whisper de FireForm y transcripción en tiempo real."
     }
+  },
+  "/tutorial": {
+    "title": "Tu primer informe en FireForm | FireForm",
+    "description": "¿Es tu primera vez con FireForm? Sigue estos pasos en orden."
   }
 }

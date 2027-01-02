@@ -256,5 +256,9 @@
       "title": "Reconeixement de veu a text — FireForm",
       "description": "Dicta informes d'incidents fora de línia amb el motor local Whisper de FireForm i transcripció en temps real."
     }
+  },
+  "/tutorial": {
+    "title": "El teu primer informe a FireForm | FireForm",
+    "description": "És la primera vegada que fas servir FireForm? Segueix aquests passos en ordre."
   }
 }

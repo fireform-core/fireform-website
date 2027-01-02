@@ -27,7 +27,8 @@
     "howItWorks": "How it works",
     "gsoc": "GSoC",
     "about": "About",
-    "contactUs": "Contact us"
+    "contactUs": "Contact us",
+    "tutorial": "Tutorial"
   },
   "megaProducts": {
     "title": "FireForm Platform",
@@ -156,7 +157,7 @@
       "prevFormAria": "Previous form",
       "nextFormAria": "Next form",
       "previewLeft": "Sample incident",
-      "previewRight": "FireForm \u00a0 / \u00a0 Preview",
+      "previewRight": "FireForm   /   Preview",
       "animationGroupAria": "Sample form animation",
       "pauseAria": "Pause animation",
       "playAria": "Play animation",
@@ -332,7 +333,14 @@
         "quote": "“Starting from an API contract agreed on before any code was written taught me how real open-source systems scale. Splitting the backend and client repositories, moving onto a production-grade database, and moving extraction and form generation to background jobs changed how I think about reliability—when first responders rely on software, every failure mode matters.”",
         "meta": "Mentors: Marc Vergés, Vincent Harkins",
         "link": "GSoC ’26 Archive →",
-        "tags": ["Python", "FastAPI", "Docker", "OpenAPI Contract", "Local LLM", "DevOps"]
+        "tags": [
+          "Python",
+          "FastAPI",
+          "Docker",
+          "OpenAPI Contract",
+          "Local LLM",
+          "DevOps"
+        ]
       },
       "abhishek": {
         "initials": "AK",
@@ -342,7 +350,13 @@
         "quote": "“Working with the United Nations OICT and the FireForm team showed me that open-source engineering isn’t just about shipping features—it’s about designing offline-first tools that work under real hardware constraints. Seeing our pipeline reach 99.5% factual fidelity on ICS forms and mentoring new contributors completely changed how I approach public-interest software.”",
         "meta": "Co-author on FireForm Research Paper",
         "link": "Read Publication →",
-        "tags": ["LLM Pipelines", "ICS Benchmarks", "Python", "Research", "Code Review"]
+        "tags": [
+          "LLM Pipelines",
+          "ICS Benchmarks",
+          "Python",
+          "Research",
+          "Code Review"
+        ]
       },
       "next": {
         "heading": "GSoC ’27?",
@@ -423,5 +437,32 @@
     "description": "We couldn’t find the page you requested. Return to the FireForm homepage to explore the platform.",
     "backHome": "Back to home",
     "viewAllProducts": "Explore Products"
+  },
+  "tutorial": {
+    "title": "Your first report in FireForm",
+    "lead": "New to FireForm? Follow these steps in order.",
+    "more": "Learn more",
+    "steps": [
+      {
+        "title": "Install FireForm",
+        "description": "Download the app and finish the first-time setup."
+      },
+      {
+        "title": "Choose a template",
+        "description": "Pick the form you need to fill, or set up your own template."
+      },
+      {
+        "title": "Describe the incident",
+        "description": "Type or dictate what happened."
+      },
+      {
+        "title": "Fill the form",
+        "description": "The model uses your notes to fill in the fields it can identify."
+      },
+      {
+        "title": "Review and export",
+        "description": "Check the PDF, fix mistakes and add missing details before sharing."
+      }
+    ]
   }
 }
